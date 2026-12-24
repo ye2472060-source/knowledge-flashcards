@@ -1,0 +1,10 @@
+{
+  "id": "it-advanced",
+  "category": "it",
+  "level": "advanced",
+  "title": "IT · 高级",
+  "status": "planned",
+  "description": "后续补充：分布式系统、高可用、性能优化、云架构等。",
+  "cards": [],
+  "questions": []
+}

@@ -1,0 +1,10 @@
+{
+  "id": "it-intermediate",
+  "category": "it",
+  "level": "intermediate",
+  "title": "IT · 中级",
+  "status": "planned",
+  "description": "后续补充：部署、缓存、鉴权、安全、数据库设计等。",
+  "cards": [],
+  "questions": []
+}

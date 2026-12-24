@@ -1,0 +1,444 @@
+{
+  "id": "it-beginner",
+  "category": "it",
+  "level": "beginner",
+  "title": "IT · 初级",
+  "status": "ready",
+  "description": "先掌握域名、服务器、API、前端后端等基础词。",
+  "cards": [
+    {
+      "category": "it",
+      "desc": "把图片、视频、网页文件缓存到全球各地节点，用户从离自己近的节点加载，速度更快。",
+      "example": "美国用户访问网站时，图片从美国节点加载，而不是每次回源站。",
+      "full": "Content Delivery Network",
+      "id": "i-cdn",
+      "term": "CDN",
+      "zh": "内容分发网络"
+    },
+    {
+      "category": "it",
+      "desc": "把域名翻译成服务器 IP 地址的系统，相当于互联网的电话簿。",
+      "example": "输入 example.com，DNS 告诉浏览器应该去哪台服务器。",
+      "full": "Domain Name System",
+      "id": "i-dns",
+      "term": "DNS",
+      "zh": "域名系统"
+    },
+    {
+      "category": "it",
+      "desc": "设备在网络中的地址标识，服务器和电脑靠 IP 找到彼此。",
+      "example": "域名最终要解析到服务器 IP，浏览器才能访问。",
+      "full": "Internet Protocol",
+      "id": "i-ip",
+      "term": "IP",
+      "zh": "互联网协议 / IP 地址"
+    },
+    {
+      "category": "it",
+      "desc": "浏览器和服务器传输网页的协议；HTTPS 多了加密，地址栏会有锁。",
+      "example": "电商站、登录页必须用 HTTPS。",
+      "full": "HyperText Transfer Protocol (Secure)",
+      "id": "i-http-https",
+      "term": "HTTP / HTTPS",
+      "zh": "超文本传输协议 / 安全版"
+    },
+    {
+      "category": "it",
+      "desc": "软件之间约定好的调用方式，让一个系统能向另一个系统要数据或发指令。",
+      "example": "网站调用支付 API，就能创建付款订单。",
+      "full": "Application Programming Interface",
+      "id": "i-api",
+      "term": "API",
+      "zh": "应用程序接口"
+    },
+    {
+      "category": "it",
+      "desc": "给开发者准备的一套工具、代码库和文档，方便接入某个服务或平台。",
+      "example": "接入地图、支付、推送时，常会安装对方的 SDK。",
+      "full": "Software Development Kit",
+      "id": "i-sdk",
+      "term": "SDK",
+      "zh": "软件开发工具包"
+    },
+    {
+      "category": "it",
+      "desc": "用键值对表示数据，API、配置文件、词库都常用它。",
+      "example": "{\"term\":\"CAC\",\"zh\":\"获客成本\"}",
+      "full": "JavaScript Object Notation",
+      "id": "i-json",
+      "term": "JSON",
+      "zh": "一种轻量数据格式"
+    },
+    {
+      "category": "it",
+      "desc": "操作关系型数据库的语言，用来查、增、改、删数据。",
+      "example": "SELECT * FROM orders WHERE status = 'paid';",
+      "full": "Structured Query Language",
+      "id": "i-sql",
+      "term": "SQL",
+      "zh": "结构化查询语言"
+    },
+    {
+      "category": "it",
+      "desc": "数据最基本的四种操作：新增、读取、更新、删除。",
+      "example": "后台管理产品，本质就是对产品数据做 CRUD。",
+      "full": "Create, Read, Update, Delete",
+      "id": "i-crud",
+      "term": "CRUD",
+      "zh": "增删改查"
+    },
+    {
+      "category": "it",
+      "desc": "用 URL 表示资源，用 GET、POST、PUT、DELETE 表示操作，是最常见的 API 风格。",
+      "example": "GET /products 读取产品，POST /orders 创建订单。",
+      "full": "Representational State Transfer",
+      "id": "i-rest",
+      "term": "REST",
+      "zh": "一种 API 设计风格"
+    },
+    {
+      "category": "it",
+      "desc": "浏览器安全规则：一个网站默认不能随便请求另一个域名的数据，除非对方允许。",
+      "example": "前端和 API 域名不同，又没配 CORS，请求会被浏览器拦住。",
+      "full": "Cross-Origin Resource Sharing",
+      "id": "i-cors",
+      "term": "CORS",
+      "zh": "跨源资源共享"
+    },
+    {
+      "category": "it",
+      "desc": "让浏览器和服务器之间的数据加密传输，HTTPS 背后用的就是 TLS。",
+      "example": "网站装了 SSL 证书后，才能正常启用 HTTPS。",
+      "full": "Secure Sockets Layer / Transport Layer Security",
+      "id": "i-ssl-tls",
+      "term": "SSL / TLS",
+      "zh": "加密传输协议"
+    },
+    {
+      "category": "it",
+      "desc": "从一台大服务器切出来的一台虚拟电脑，你可以自己装系统、软件和网站。",
+      "example": "自由度比共享主机高，但安全、更新、备份也要自己管。",
+      "full": "Virtual Private Server",
+      "id": "i-vps",
+      "term": "VPS",
+      "zh": "虚拟专用服务器"
+    },
+    {
+      "category": "it",
+      "desc": "通过命令行安全登录远程服务器，管理文件、服务和部署。",
+      "example": "ssh user@server-ip",
+      "full": "Secure Shell",
+      "id": "i-ssh",
+      "term": "SSH",
+      "zh": "安全远程登录协议"
+    },
+    {
+      "category": "it",
+      "desc": "在电脑和服务器之间传文件。SFTP 是加密版，更安全。",
+      "example": "把网站文件上传到主机，常用 FTP 或 SFTP。",
+      "full": "File Transfer Protocol / Secure FTP",
+      "id": "i-ftp-sftp",
+      "term": "FTP / SFTP",
+      "zh": "文件传输协议 / 安全版"
+    },
+    {
+      "category": "it",
+      "desc": "代码提交后自动测试、构建、部署，减少手动上线和出错。",
+      "example": "推送 GitHub 后自动部署到服务器，就是 CD 的一种。",
+      "full": "Continuous Integration / Delivery",
+      "id": "i-ci-cd",
+      "term": "CI / CD",
+      "zh": "持续集成 / 持续交付"
+    },
+    {
+      "category": "it",
+      "desc": "把应用和它需要的环境打包成容器，换机器也能一致运行。",
+      "example": "本地能跑、服务器也能跑，减少环境不一致问题。",
+      "full": "Docker",
+      "id": "i-docker",
+      "term": "Docker",
+      "zh": "容器化工具"
+    },
+    {
+      "category": "it",
+      "desc": "管理大量容器的部署、扩容、恢复和负载均衡，适合大型系统。",
+      "example": "小网站通常用不上 K8s，复杂度太高。",
+      "full": "Kubernetes",
+      "id": "i-k8s",
+      "term": "K8s",
+      "zh": "容器编排系统"
+    },
+    {
+      "category": "it",
+      "desc": "CPU 擅长通用计算和逻辑；GPU 擅长并行计算，图形、视频和 AI 训练常用。",
+      "example": "跑网站主要看 CPU，训练 AI 模型主要看 GPU。",
+      "full": "Central / Graphics Processing Unit",
+      "id": "i-cpu-gpu",
+      "term": "CPU / GPU",
+      "zh": "中央处理器 / 图形处理器"
+    },
+    {
+      "category": "it",
+      "desc": "RAM 是临时工作区，断电就清空；ROM 是更固定的存储。日常说的手机内存常指 RAM。",
+      "example": "RAM 越大，同时开的应用通常越不容易卡。",
+      "full": "Random Access Memory / Read-Only Memory",
+      "id": "i-ram-rom",
+      "term": "RAM / ROM",
+      "zh": "运行内存 / 只读存储"
+    },
+    {
+      "category": "it",
+      "desc": "SSD 快、抗震、价格较高；HDD 容量便宜但速度慢。",
+      "example": "系统和网站放 SSD，打开速度通常明显更快。",
+      "full": "Solid State Drive / Hard Disk Drive",
+      "id": "i-ssd-hdd",
+      "term": "SSD / HDD",
+      "zh": "固态硬盘 / 机械硬盘"
+    },
+    {
+      "category": "it",
+      "desc": "管理电脑或手机硬件和软件的基础系统，比如 Windows、macOS、Linux、iOS。",
+      "example": "服务器常用 Linux，个人电脑常用 Windows 或 macOS。",
+      "full": "Operating System",
+      "id": "i-os",
+      "term": "OS",
+      "zh": "操作系统"
+    },
+    {
+      "category": "it",
+      "desc": "UI 是看到的界面长什么样；UX 是用起来顺不顺、流程合不合理。",
+      "example": "按钮好看是 UI，少点三步完成下单是 UX。",
+      "full": "User Interface / User Experience",
+      "id": "i-ui-ux",
+      "term": "UI / UX",
+      "zh": "用户界面 / 用户体验"
+    },
+    {
+      "category": "it",
+      "desc": "服务器签发给用户的一串令牌，之后请求带上它证明身份。",
+      "example": "登录成功后，前端保存 token，请求接口时带上。",
+      "full": "JSON Web Token",
+      "id": "i-jwt",
+      "term": "JWT",
+      "zh": "一种登录令牌格式"
+    },
+    {
+      "category": "it",
+      "desc": "让你不用交出密码，就能授权一个应用访问另一个服务的有限权限。",
+      "example": "用 Google 账号登录第三方网站，背后常用 OAuth。",
+      "full": "Open Authorization",
+      "id": "i-oauth",
+      "term": "OAuth",
+      "zh": "开放授权协议"
+    },
+    {
+      "category": "it",
+      "desc": "SSO 是登录一次多个系统通用；MFA 是密码之外再加验证码等第二重验证。",
+      "example": "公司账号登录邮箱、文档、后台都通用，是 SSO。",
+      "full": "Single Sign-On / Multi-Factor Authentication",
+      "id": "i-sso-mfa",
+      "term": "SSO / MFA",
+      "zh": "单点登录 / 多因素认证"
+    },
+    {
+      "category": "it",
+      "desc": "在公共网络上建立加密通道，常用于远程办公或改变网络出口位置。",
+      "example": "VPN 是通道，VPS 是服务器，两者不是一回事。",
+      "full": "Virtual Private Network",
+      "id": "i-vpn",
+      "term": "VPN",
+      "zh": "虚拟专用网络"
+    },
+    {
+      "category": "it",
+      "desc": "某件事发生后，系统主动向你指定的地址发通知。",
+      "example": "用户付款成功，Stripe 通过 Webhook 通知你的网站改订单状态。",
+      "full": "Webhook",
+      "id": "i-webhook",
+      "term": "Webhook",
+      "zh": "事件回调通知"
+    },
+    {
+      "category": "it",
+      "desc": "按时间表自动执行任务，比如每天抓数据、每小时清理缓存。",
+      "example": "每天凌晨 2 点自动更新展会数据，就靠 Cron。",
+      "full": "Cron Job",
+      "id": "i-cron",
+      "term": "Cron",
+      "zh": "定时任务"
+    },
+    {
+      "category": "it",
+      "desc": "把常用数据临时存起来，下次直接拿，不用重新计算或请求。",
+      "example": "图片缓存后，第二次打开页面会快很多。",
+      "full": "Cache",
+      "id": "i-cache",
+      "term": "Cache",
+      "zh": "缓存"
+    },
+    {
+      "category": "it",
+      "desc": "Cookie 存在浏览器里；Session 通常存在服务器端，两者常一起维持登录状态。",
+      "example": "关掉页面再打开还保持登录，常靠 Cookie 和 Session。",
+      "full": "Cookie / Session",
+      "id": "i-cookie-session",
+      "term": "Cookie / Session",
+      "zh": "浏览器小数据 / 服务器会话"
+    },
+    {
+      "category": "it",
+      "desc": "延迟是数据来回要多久；带宽是单位时间能传多少数据。",
+      "example": "带宽大不等于延迟低，跨国访问常慢在延迟。",
+      "full": "Latency / Bandwidth",
+      "id": "i-latency-bandwidth",
+      "term": "Latency / Bandwidth",
+      "zh": "延迟 / 带宽"
+    },
+    {
+      "category": "it",
+      "desc": "把访问流量分给多台服务器，避免一台被压垮。",
+      "example": "大促流量暴涨时，多台服务器一起扛。",
+      "full": "Load Balancer",
+      "id": "i-load-balancer",
+      "term": "Load Balancer",
+      "zh": "负载均衡器"
+    },
+    {
+      "category": "it",
+      "desc": "站在服务器前面接收请求，再转发给后面的应用，常用于 HTTPS、缓存和分流。",
+      "example": "Nginx 经常作为反向代理，把请求转给 Node 应用。",
+      "full": "Reverse Proxy",
+      "id": "i-reverse-proxy",
+      "term": "Reverse Proxy",
+      "zh": "反向代理"
+    },
+    {
+      "category": "it",
+      "desc": "用大量请求把网站打到无法正常服务。",
+      "example": "CDN 和防火墙常用来缓解 DDoS。",
+      "full": "Distributed Denial of Service",
+      "id": "i-ddos",
+      "term": "DDoS",
+      "zh": "分布式拒绝服务攻击"
+    },
+    {
+      "category": "it",
+      "desc": "XSS 是把恶意脚本注入页面；CSRF 是借你的登录状态偷偷发请求。",
+      "example": "评论区没过滤脚本，可能出现 XSS 风险。",
+      "full": "Cross-Site Scripting / Request Forgery",
+      "id": "i-xss-csrf",
+      "term": "XSS / CSRF",
+      "zh": "跨站脚本 / 跨站请求伪造"
+    },
+    {
+      "category": "it",
+      "desc": "哈希是单向指纹，不能还原；加密可以解密还原。密码应该哈希存储。",
+      "example": "验证密码时比较哈希值，而不是保存明文密码。",
+      "full": "Hash / Encryption",
+      "id": "i-hash-encryption",
+      "term": "Hash / Encryption",
+      "zh": "哈希 / 加密"
+    },
+    {
+      "category": "it",
+      "desc": "前端是用户看到和操作的部分；后端处理数据、业务逻辑、数据库和接口。",
+      "example": "闪卡翻面是前端；如果要保存学习进度到账号，就需要后端。",
+      "full": "Frontend / Backend",
+      "id": "i-frontend-backend",
+      "term": "Frontend / Backend",
+      "zh": "前端 / 后端"
+    },
+    {
+      "category": "it",
+      "desc": "不用自己管服务器，代码按请求运行，按用量付费。名字叫无服务器，其实服务器由平台管。",
+      "example": "一个小 API 用云函数跑，就是 Serverless。",
+      "full": "Serverless",
+      "id": "i-serverless",
+      "term": "Serverless",
+      "zh": "无服务器架构"
+    },
+    {
+      "category": "it",
+      "desc": "A 记录指向 IP；CNAME 指向另一个域名；MX 管邮件；TXT 常用于验证和安全配置。",
+      "example": "绑域名到服务器常用 A 记录，绑到平台常用 CNAME。",
+      "full": "DNS Record Types",
+      "id": "i-dns-records",
+      "term": "A / CNAME / MX / TXT",
+      "zh": "常见 DNS 记录类型"
+    }
+  ],
+  "questions": [
+    {
+      "id": "i-beginner-q01",
+      "question": "DNS 和 CDN 有什么区别？",
+      "answer": "DNS 负责把域名解析到服务器地址；CDN 负责把内容缓存到离用户近的节点，加快加载。",
+      "detail": "DNS 是指路，CDN 是就近取货。"
+    },
+    {
+      "id": "i-beginner-q02",
+      "question": "输入域名后，浏览器大概做了什么？",
+      "answer": "先查 DNS 找到 IP，再连接服务器，请求页面文件，最后渲染 HTML、CSS 和 JavaScript。",
+      "detail": "如果有 CDN，静态文件可能直接从附近节点返回。"
+    },
+    {
+      "id": "i-beginner-q03",
+      "question": "HTTP 和 HTTPS 有什么区别？",
+      "answer": "HTTPS 是加密版 HTTP，能保护传输内容并验证网站身份。",
+      "detail": "登录、支付、表单页面必须用 HTTPS。"
+    },
+    {
+      "id": "i-beginner-q04",
+      "question": "API 和 SDK 有什么区别？",
+      "answer": "API 是调用规则和接口；SDK 是封装好的开发工具包，帮开发者更容易调用 API。",
+      "detail": "API 是菜单规则，SDK 是现成的点餐工具。"
+    },
+    {
+      "id": "i-beginner-q05",
+      "question": "前端、后端、数据库分别负责什么？",
+      "answer": "前端负责用户看到和操作的界面；后端处理业务逻辑；数据库保存数据。",
+      "detail": "闪卡翻面是前端，保存账号进度通常需要后端和数据库。"
+    },
+    {
+      "id": "i-beginner-q06",
+      "question": "为什么闪卡网站可以不用后端和数据库？",
+      "answer": "因为词库是固定文件，页面逻辑在浏览器里运行，不需要登录、保存用户数据或调用私密接口。",
+      "detail": "这类网站叫静态网站，适合放 GitHub Pages。"
+    },
+    {
+      "id": "i-beginner-q07",
+      "question": "Cookie 和 Session 有什么区别？",
+      "answer": "Cookie 存在浏览器里；Session 通常存在服务器端，两者常一起维持登录状态。",
+      "detail": "浏览器带 Cookie 来，服务器用 Session 认出你。"
+    },
+    {
+      "id": "i-beginner-q08",
+      "question": "为什么改了网站，用户还看到旧页面？",
+      "answer": "可能是浏览器缓存、CDN 缓存或 DNS 还没更新。",
+      "detail": "可以等缓存过期、刷新缓存，或给文件加版本号。"
+    },
+    {
+      "id": "i-beginner-q09",
+      "question": "CORS 报错是什么意思？",
+      "answer": "浏览器阻止了一个域名去请求另一个域名的数据，因为对方没有允许跨源访问。",
+      "detail": "前端和 API 分域名时，经常需要配置 CORS。"
+    },
+    {
+      "id": "i-beginner-q10",
+      "question": "VPS 和共享主机有什么区别？",
+      "answer": "VPS 像一台自己的虚拟电脑，自由度高但要自己维护；共享主机省心但限制更多。",
+      "detail": "静态闪卡用不上 VPS，GitHub Pages 就够了。"
+    },
+    {
+      "id": "i-beginner-q11",
+      "question": "Webhook 和主动查询 API 有什么区别？",
+      "answer": "Webhook 是事件发生后对方主动通知你；主动查询是你定时去问有没有新结果。",
+      "detail": "付款成功通知常用 Webhook。"
+    },
+    {
+      "id": "i-beginner-q12",
+      "question": "GitHub 仓库和 GitHub Pages 有什么区别？",
+      "answer": "仓库用来存代码和词库；GitHub Pages 把仓库里的静态文件发布成可访问的网页。",
+      "detail": "改仓库文件并提交后，Pages 会更新网站。"
+    }
+  ]
+}

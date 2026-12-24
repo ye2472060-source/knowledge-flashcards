@@ -1,0 +1,444 @@
+{
+  "id": "marketing-beginner",
+  "category": "marketing",
+  "level": "beginner",
+  "title": "营销 · 初级",
+  "status": "ready",
+  "description": "先掌握投放、SEO、转化和客户价值等基础词。",
+  "cards": [
+    {
+      "category": "marketing",
+      "desc": "获得一个新客户平均花了多少钱，通常包含广告、内容、销售等获客投入。",
+      "example": "CAC = 获客总成本 ÷ 新增客户数。花 10,000 元获得 100 个客户，CAC = 100 元。",
+      "full": "Customer Acquisition Cost",
+      "id": "m-cac",
+      "term": "CAC",
+      "zh": "获客成本"
+    },
+    {
+      "category": "marketing",
+      "desc": "每花 1 元广告费，带来多少广告归因收入。它看收入，不直接等于利润。",
+      "example": "ROAS = 广告收入 ÷ 广告支出。收入 5,000 元、支出 1,000 元，ROAS = 5。",
+      "full": "Return on Ad Spend",
+      "id": "m-roas",
+      "term": "ROAS",
+      "zh": "广告支出回报率"
+    },
+    {
+      "category": "marketing",
+      "desc": "一项投入最终赚回了多少，计算时要扣除成本，比 ROAS 更接近真实收益。",
+      "example": "ROI =（收益 − 成本）÷ 成本。投入 1,000 元、净赚 500 元，ROI = 50%。",
+      "full": "Return on Investment",
+      "id": "m-roi",
+      "term": "ROI",
+      "zh": "投资回报率"
+    },
+    {
+      "category": "marketing",
+      "desc": "看到广告或搜索结果的人里，有多少比例点了进来，反映素材和标题的吸引力。",
+      "example": "CTR = 点击数 ÷ 展示数。展示 10,000 次、点击 300 次，CTR = 3%。",
+      "full": "Click-Through Rate",
+      "id": "m-ctr",
+      "term": "CTR",
+      "zh": "点击率"
+    },
+    {
+      "category": "marketing",
+      "desc": "广告每获得一次点击平均花多少钱。",
+      "example": "CPC = 广告支出 ÷ 点击数。花 600 元获得 300 次点击，CPC = 2 元。",
+      "full": "Cost Per Click",
+      "id": "m-cpc",
+      "term": "CPC",
+      "zh": "单次点击成本"
+    },
+    {
+      "category": "marketing",
+      "desc": "广告展示 1,000 次需要多少钱，常用于比较不同渠道的曝光价格。",
+      "example": "CPM = 广告支出 ÷ 展示数 × 1,000。",
+      "full": "Cost Per Mille",
+      "id": "m-cpm",
+      "term": "CPM",
+      "zh": "千次展示成本"
+    },
+    {
+      "category": "marketing",
+      "desc": "获得一次目标动作平均花多少钱，目标动作可以是购买、注册或提交询盘。",
+      "example": "CPA = 广告支出 ÷ 转化数。",
+      "full": "Cost Per Acquisition / Action",
+      "id": "m-cpa",
+      "term": "CPA",
+      "zh": "单次转化成本"
+    },
+    {
+      "category": "marketing",
+      "desc": "获得一条销售线索平均花多少钱，B2B 广告和询盘型业务常用。",
+      "example": "CPL = 获客支出 ÷ 线索数。",
+      "full": "Cost Per Lead",
+      "id": "m-cpl",
+      "term": "CPL",
+      "zh": "单条线索成本"
+    },
+    {
+      "category": "marketing",
+      "desc": "访问者或点击者中，完成购买、注册、询盘等目标动作的比例。",
+      "example": "CVR = 转化数 ÷ 访问数。1,000 次访问产生 30 单，CVR = 3%。",
+      "full": "Conversion Rate",
+      "id": "m-cvr",
+      "term": "CVR",
+      "zh": "转化率"
+    },
+    {
+      "category": "marketing",
+      "desc": "每笔订单平均金额，提高 AOV 常靠组合装、满减门槛和加购推荐。",
+      "example": "AOV = 总收入 ÷ 订单数。",
+      "full": "Average Order Value",
+      "id": "m-aov",
+      "term": "AOV",
+      "zh": "平均客单价"
+    },
+    {
+      "category": "marketing",
+      "desc": "一个客户在整个关系周期内预计带来的收入或毛利，常与 CAC 一起判断获客是否划算。",
+      "example": "如果 LTV 明显高于 CAC，获客模型通常更健康；具体还要看毛利和回款周期。",
+      "full": "Lifetime Value",
+      "id": "m-ltv",
+      "term": "LTV",
+      "zh": "客户生命周期价值"
+    },
+    {
+      "category": "marketing",
+      "desc": "某个周期内，每个用户平均贡献多少收入。",
+      "example": "ARPU = 周期收入 ÷ 周期用户数。",
+      "full": "Average Revenue Per User",
+      "id": "m-arpu",
+      "term": "ARPU",
+      "zh": "每用户平均收入"
+    },
+    {
+      "category": "marketing",
+      "desc": "订阅制业务每月可重复获得的收入，不含一次性收入。",
+      "example": "100 个用户每月各付 50 元，MRR = 5,000 元。",
+      "full": "Monthly Recurring Revenue",
+      "id": "m-mrr",
+      "term": "MRR",
+      "zh": "月经常性收入"
+    },
+    {
+      "category": "marketing",
+      "desc": "把月经常性收入年化后的指标，常用于 SaaS 业务规模表达。",
+      "example": "ARR ≈ MRR × 12。",
+      "full": "Annual Recurring Revenue",
+      "id": "m-arr",
+      "term": "ARR",
+      "zh": "年经常性收入"
+    },
+    {
+      "category": "marketing",
+      "desc": "每天或每月实际活跃的用户数。DAU/MAU 越高，通常说明用户使用越频繁。",
+      "example": "DAU 2,000、MAU 10,000，DAU/MAU = 20%。",
+      "full": "Daily / Monthly Active Users",
+      "id": "m-dau-mau",
+      "term": "DAU / MAU",
+      "zh": "日活 / 月活用户"
+    },
+    {
+      "category": "marketing",
+      "desc": "平台或店铺在一段时间内成交订单的总金额，通常不等于实际到账收入。",
+      "example": "GMV 可能包含未付款、退款前或优惠前的订单金额，具体看平台口径。",
+      "full": "Gross Merchandise Volume",
+      "id": "m-gmv",
+      "term": "GMV",
+      "zh": "商品交易总额"
+    },
+    {
+      "category": "marketing",
+      "desc": "用全店总收入除以全部营销支出，观察整体营销效率，避免只看单渠道归因。",
+      "example": "MER = 总收入 ÷ 总营销支出。",
+      "full": "Marketing Efficiency Ratio",
+      "id": "m-mer",
+      "term": "MER",
+      "zh": "营销效率比"
+    },
+    {
+      "category": "marketing",
+      "desc": "通过内容、页面结构、技术和外链，让网站在 Google 等搜索结果中获得自然流量。",
+      "example": "优化产品页标题、内容和内链，争取核心关键词排名。",
+      "full": "Search Engine Optimization",
+      "id": "m-seo",
+      "term": "SEO",
+      "zh": "搜索引擎优化"
+    },
+    {
+      "category": "marketing",
+      "desc": "广义上包括搜索广告和 SEO；日常口语里常特指 Google Ads 等付费搜索广告。",
+      "example": "用户搜关键词时，付费让广告出现在搜索结果上方。",
+      "full": "Search Engine Marketing",
+      "id": "m-sem",
+      "term": "SEM",
+      "zh": "搜索引擎营销"
+    },
+    {
+      "category": "marketing",
+      "desc": "广告按点击计费的模式，Google 搜索广告是典型代表。",
+      "example": "广告展示不一定收费，用户点击后才扣费。",
+      "full": "Pay Per Click",
+      "id": "m-ppc",
+      "term": "PPC",
+      "zh": "按点击付费"
+    },
+    {
+      "category": "marketing",
+      "desc": "用户在搜索引擎输入关键词后看到的结果页面。",
+      "example": "SEO 排名就是看你的页面在 SERP 的第几位。",
+      "full": "Search Engine Results Page",
+      "id": "m-serp",
+      "term": "SERP",
+      "zh": "搜索结果页"
+    },
+    {
+      "category": "marketing",
+      "desc": "加在链接后面的来源标记，用来区分流量来自哪个渠道、活动或素材。",
+      "example": "?utm_source=instagram&utm_medium=social&utm_campaign=launch",
+      "full": "Urchin Tracking Module",
+      "id": "m-utm",
+      "term": "UTM",
+      "zh": "链接追踪参数"
+    },
+    {
+      "category": "marketing",
+      "desc": "Google 的网站与应用数据分析工具，用事件记录访问、点击、购买等行为。",
+      "example": "用 GA4 看流量来源、页面表现和购买转化。",
+      "full": "Google Analytics 4",
+      "id": "m-ga4",
+      "term": "GA4",
+      "zh": "Google 分析 4"
+    },
+    {
+      "category": "marketing",
+      "desc": "查看网站在 Google 搜索中的展示、点击、关键词、索引和技术问题。",
+      "example": "GSC 能看到哪些搜索词带来了曝光和点击。",
+      "full": "Google Search Console",
+      "id": "m-gsc",
+      "term": "GSC",
+      "zh": "Google 搜索控制台"
+    },
+    {
+      "category": "marketing",
+      "desc": "管理客户资料、沟通记录、销售阶段和跟进任务的系统或方法。",
+      "example": "把询盘客户放进 CRM，按阶段跟进报价和成交。",
+      "full": "Customer Relationship Management",
+      "id": "m-crm",
+      "term": "CRM",
+      "zh": "客户关系管理"
+    },
+    {
+      "category": "marketing",
+      "desc": "引导用户下一步动作的按钮或文案，比如购买、询价、下载、预约。",
+      "example": "“立即询价”“加入购物车”都是 CTA。",
+      "full": "Call To Action",
+      "id": "m-cta",
+      "term": "CTA",
+      "zh": "行动号召"
+    },
+    {
+      "category": "marketing",
+      "desc": "真实用户创作的评价、开箱、晒单、视频等内容，通常比品牌自说自话更可信。",
+      "example": "客户拍的开箱视频被品牌转发，就是 UGC。",
+      "full": "User-Generated Content",
+      "id": "m-ugc",
+      "term": "UGC",
+      "zh": "用户生成内容"
+    },
+    {
+      "category": "marketing",
+      "desc": "KOL 偏有影响力的达人或专家；KOC 偏真实消费者中的口碑分享者。",
+      "example": "大博主种草偏 KOL，普通用户真实测评偏 KOC。",
+      "full": "Key Opinion Leader / Consumer",
+      "id": "m-kol-koc",
+      "term": "KOL / KOC",
+      "zh": "关键意见领袖 / 关键意见消费者"
+    },
+    {
+      "category": "marketing",
+      "desc": "品牌绕过经销商，直接通过官网、社媒等渠道把产品卖给消费者。",
+      "example": "品牌独立站直接卖给终端用户，就是 DTC。",
+      "full": "Direct To Consumer",
+      "id": "m-dtc",
+      "term": "DTC",
+      "zh": "直达消费者"
+    },
+    {
+      "category": "marketing",
+      "desc": "B2B 是卖给公司或商家；B2C 是卖给个人消费者。两者决策链和内容打法差别很大。",
+      "example": "定制包装卖给品牌商是 B2B，卖给个人买家是 B2C。",
+      "full": "Business to Business / Consumer",
+      "id": "m-b2b-b2c",
+      "term": "B2B / B2C",
+      "zh": "企业对企业 / 企业对消费者"
+    },
+    {
+      "category": "marketing",
+      "desc": "最适合你的产品、最可能购买且最有价值的客户类型。",
+      "example": "先定义 ICP，再决定广告投给谁、内容写给谁。",
+      "full": "Ideal Customer Profile",
+      "id": "m-icp",
+      "term": "ICP",
+      "zh": "理想客户画像"
+    },
+    {
+      "category": "marketing",
+      "desc": "MQL 是营销判断有兴趣的线索；SQL 是销售确认值得跟进的线索。",
+      "example": "下载资料可能是 MQL，明确询价和预算后可能成为 SQL。",
+      "full": "Marketing / Sales Qualified Lead",
+      "id": "m-mql-sql",
+      "term": "MQL / SQL",
+      "zh": "营销合格线索 / 销售合格线索"
+    },
+    {
+      "category": "marketing",
+      "desc": "从大到小估算市场规模：全部市场、你能服务的市场、短期实际能拿到的市场。",
+      "example": "做新品前先估 TAM，再收窄到 SAM 和 SOM。",
+      "full": "Total / Serviceable Available / Obtainable Market",
+      "id": "m-tam-sam-som",
+      "term": "TAM / SAM / SOM",
+      "zh": "总市场 / 可服务市场 / 可获得市场"
+    },
+    {
+      "category": "marketing",
+      "desc": "衡量客户愿不愿意把你推荐给别人，反映满意度和口碑潜力。",
+      "example": "NPS = 推荐者占比 − 贬损者占比。",
+      "full": "Net Promoter Score",
+      "id": "m-nps",
+      "term": "NPS",
+      "zh": "净推荐值"
+    },
+    {
+      "category": "marketing",
+      "desc": "产品真正满足某个市场需求，用户愿意买、愿意留下来，甚至主动推荐。",
+      "example": "没到 PMF 时疯狂投广告，通常只是更快烧钱。",
+      "full": "Product-Market Fit",
+      "id": "m-pmf",
+      "term": "PMF",
+      "zh": "产品市场契合"
+    },
+    {
+      "category": "marketing",
+      "desc": "通过改页面、文案、价格呈现、流程等，提高访问者完成目标动作的比例。",
+      "example": "把询价按钮做得更清楚，属于 CRO。",
+      "full": "Conversion Rate Optimization",
+      "id": "m-cro",
+      "term": "CRO",
+      "zh": "转化率优化"
+    },
+    {
+      "category": "marketing",
+      "desc": "区分具体商品规格的编码，颜色、尺寸、型号不同通常就是不同 SKU。",
+      "example": "同一款杯子黑色和白色，是两个 SKU。",
+      "full": "Stock Keeping Unit",
+      "id": "m-sku",
+      "term": "SKU",
+      "zh": "库存单位"
+    },
+    {
+      "category": "marketing",
+      "desc": "通过邮件向订阅用户发送内容、活动、产品或召回信息。",
+      "example": "弃购提醒、新品发布、会员优惠都常用 EDM。",
+      "full": "Email Direct Marketing",
+      "id": "m-edm",
+      "term": "EDM",
+      "zh": "电子邮件营销"
+    },
+    {
+      "category": "marketing",
+      "desc": "一段时间内停止购买、取消订阅或不再活跃的客户比例。",
+      "example": "月初 1,000 个订阅用户，月内流失 50 个，流失率 = 5%。",
+      "full": "Churn Rate",
+      "id": "m-churn",
+      "term": "Churn Rate",
+      "zh": "流失率"
+    },
+    {
+      "category": "marketing",
+      "desc": "判断一次转化应该算到哪个渠道、广告或触点头上。",
+      "example": "用户先看 IG、后搜 Google 下单，功劳怎么分，就是归因问题。",
+      "full": "Attribution",
+      "id": "m-attribution",
+      "term": "Attribution",
+      "zh": "归因"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m-beginner-q01",
+      "question": "ROAS 很高，就一定赚钱吗？",
+      "answer": "不一定。ROAS 只看广告收入和广告支出，还没扣产品成本、运费、退款和平台费。",
+      "detail": "判断是否赚钱还要看毛利、CAC、LTV 和实际利润。"
+    },
+    {
+      "id": "m-beginner-q02",
+      "question": "CAC 和 CPA 有什么区别？",
+      "answer": "CAC 是获得一个新客户的成本；CPA 是一次转化动作的成本，转化不一定等于新客户。",
+      "detail": "提交询盘可以算一次 CPA，但只有真正成为客户后才进入 CAC。"
+    },
+    {
+      "id": "m-beginner-q03",
+      "question": "CTR 很高，但没有转化，先查什么？",
+      "answer": "先查流量是否精准、落地页是否承接、价格和信任信息是否清楚、CTA 是否明确。",
+      "detail": "点击高说明素材吸引人，没转化通常是页面或人群匹配出了问题。"
+    },
+    {
+      "id": "m-beginner-q04",
+      "question": "SEO 和 SEM 有什么区别？",
+      "answer": "SEO 是靠自然排名获得流量；SEM 广义包含搜索营销，日常常指付费搜索广告。",
+      "detail": "SEO 慢但长期，搜索广告快但持续花钱。"
+    },
+    {
+      "id": "m-beginner-q05",
+      "question": "为什么 LTV 要和 CAC 一起看？",
+      "answer": "因为只看获客成本无法判断划不划算，还要看客户一辈子能带来多少价值。",
+      "detail": "LTV 明显高于 CAC，获客模型才更健康。"
+    },
+    {
+      "id": "m-beginner-q06",
+      "question": "B2B 和 B2C 的内容打法有什么不同？",
+      "answer": "B2B 更重专业、案例、规格、信任和决策链；B2C 更重情绪、场景、价格和即时转化。",
+      "detail": "B2B 决策慢，内容要帮客户降低采购风险。"
+    },
+    {
+      "id": "m-beginner-q07",
+      "question": "UTM 是干什么的？",
+      "answer": "UTM 是加在链接上的来源标记，用来区分流量来自哪个渠道、活动或素材。",
+      "detail": "例如 utm_source=instagram&utm_medium=social。"
+    },
+    {
+      "id": "m-beginner-q08",
+      "question": "GA4 和 GSC 有什么区别？",
+      "answer": "GA4 看用户进站后的行为；GSC 看网站在 Google 搜索里的曝光、点击和关键词。",
+      "detail": "一个看站内行为，一个看搜索表现。"
+    },
+    {
+      "id": "m-beginner-q09",
+      "question": "自然流量和付费流量有什么区别？",
+      "answer": "自然流量来自搜索、社媒等非直接付费渠道；付费流量是花钱买来的点击或曝光。",
+      "detail": "自然流量慢但可沉淀，付费流量快但停投就停。"
+    },
+    {
+      "id": "m-beginner-q10",
+      "question": "转化率低，应该先改流量还是页面？",
+      "answer": "先确认流量是否精准，再看页面承接。流量不对，页面再好也难转化。",
+      "detail": "常见顺序：人群 → 承诺一致性 → 价格/信任 → CTA → 表单摩擦。"
+    },
+    {
+      "id": "m-beginner-q11",
+      "question": "KOL 和 KOC 应该怎么选？",
+      "answer": "KOL 适合借影响力和专业背书；KOC 适合真实口碑和种草信任。",
+      "detail": "预算有限时，多个真实 KOC 有时比一个大 KOL 更有效。"
+    },
+    {
+      "id": "m-beginner-q12",
+      "question": "为什么归因不能只看最后一次点击？",
+      "answer": "因为用户通常被多个触点影响，最后一次点击只是临门一脚。",
+      "detail": "只看最后点击，会低估社媒、内容和品牌曝光的作用。"
+    }
+  ]
+}
