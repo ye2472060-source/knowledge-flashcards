@@ -3,8 +3,524 @@
   "category": "it",
   "level": "advanced",
   "title": "IT · 高级",
-  "status": "planned",
-  "description": "后续补充：分布式系统、高可用、性能优化、云架构等。",
-  "cards": [],
-  "questions": []
+  "status": "ready",
+  "description": "IT高级：分布式、系统性能、网络协议、AI推理与可靠性工程。",
+  "cards": [
+    {
+      "id": "i-advanced-bloom-filter",
+      "category": "it",
+      "domain": "ds",
+      "domainName": "数据结构",
+      "term": "Bloom Filter",
+      "full": "Bloom Filter",
+      "zh": "布隆过滤器",
+      "desc": "用位数组和多个哈希判断元素可能存在或一定不存在，省空间但有误判。",
+      "example": "缓存穿透防护常用布隆过滤器。"
+    },
+    {
+      "id": "i-advanced-skip-list",
+      "category": "it",
+      "domain": "ds",
+      "domainName": "数据结构",
+      "term": "Skip List",
+      "full": "Skip List",
+      "zh": "跳表",
+      "desc": "在有序链表上加多层索引，实现接近平衡树的查找效率。",
+      "example": "Redis 有序集合底层使用跳表。"
+    },
+    {
+      "id": "i-advanced-red-black-tree",
+      "category": "it",
+      "domain": "ds",
+      "domainName": "数据结构",
+      "term": "Red-Black Tree",
+      "full": "Red-Black Tree",
+      "zh": "红黑树",
+      "desc": "一种自平衡二叉搜索树，通过颜色规则保持大致平衡。",
+      "example": "很多语言的有序 Map 底层用红黑树。"
+    },
+    {
+      "id": "i-advanced-trie",
+      "category": "it",
+      "domain": "ds",
+      "domainName": "数据结构",
+      "term": "Trie",
+      "full": "Trie / Prefix Tree",
+      "zh": "字典树 / 前缀树",
+      "desc": "按字符逐层存储字符串，适合前缀搜索和自动补全。",
+      "example": "输入法联想、搜索提示常用 Trie。"
+    },
+    {
+      "id": "i-advanced-branch-prediction",
+      "category": "it",
+      "domain": "org",
+      "domainName": "计算机组成",
+      "term": "Branch Prediction",
+      "full": "Branch Prediction",
+      "zh": "分支预测",
+      "desc": "CPU 提前猜测条件分支走向，猜对可保持流水线满载。",
+      "example": "猜错会清空流水线，造成性能损失。"
+    },
+    {
+      "id": "i-advanced-mesi",
+      "category": "it",
+      "domain": "org",
+      "domainName": "计算机组成",
+      "term": "MESI",
+      "full": "MESI Protocol",
+      "zh": "缓存一致性协议",
+      "desc": "多核 CPU 维护各核心缓存数据一致性的协议。",
+      "example": "一个核心改了数据，其他核心的缓存要失效或更新。"
+    },
+    {
+      "id": "i-advanced-numa",
+      "category": "it",
+      "domain": "org",
+      "domainName": "计算机组成",
+      "term": "NUMA",
+      "full": "Non-Uniform Memory Access",
+      "zh": "非统一内存访问",
+      "desc": "多路服务器中，CPU 访问本地内存快，访问远端内存慢。",
+      "example": "高性能程序要考虑线程和内存的亲和性。"
+    },
+    {
+      "id": "i-advanced-superscalar",
+      "category": "it",
+      "domain": "org",
+      "domainName": "计算机组成",
+      "term": "Superscalar",
+      "full": "Superscalar",
+      "zh": "超标量",
+      "desc": "CPU 一个时钟周期发射多条指令并行执行。",
+      "example": "现代 CPU 靠超标量和乱序执行提高性能。"
+    },
+    {
+      "id": "i-advanced-ebpf",
+      "category": "it",
+      "domain": "os",
+      "domainName": "操作系统",
+      "term": "eBPF",
+      "full": "Extended Berkeley Packet Filter",
+      "zh": "扩展伯克利包过滤器",
+      "desc": "在内核中安全运行小程序，用于观测、网络和安全。",
+      "example": "不用改内核源码，也能追踪系统行为。"
+    },
+    {
+      "id": "i-advanced-io-uring",
+      "category": "it",
+      "domain": "os",
+      "domainName": "操作系统",
+      "term": "io_uring",
+      "full": "io_uring",
+      "zh": "Linux 异步 IO 接口",
+      "desc": "通过共享环形队列批量提交和完成 IO，减少系统调用开销。",
+      "example": "高性能存储和网络程序常用 io_uring。"
+    },
+    {
+      "id": "i-advanced-memory-barrier",
+      "category": "it",
+      "domain": "os",
+      "domainName": "操作系统",
+      "term": "Memory Barrier",
+      "full": "Memory Barrier",
+      "zh": "内存屏障",
+      "desc": "限制 CPU 和编译器重排内存访问，保证多线程可见性顺序。",
+      "example": "无锁编程里顺序错了会出现诡异 bug。"
+    },
+    {
+      "id": "i-advanced-cas",
+      "category": "it",
+      "domain": "os",
+      "domainName": "操作系统",
+      "term": "CAS",
+      "full": "Compare-And-Swap",
+      "zh": "比较并交换",
+      "desc": "原子地比较内存值，相等才替换，是无锁算法基础。",
+      "example": "自旋锁和原子计数器常用 CAS。"
+    },
+    {
+      "id": "i-advanced-quic",
+      "category": "it",
+      "domain": "network",
+      "domainName": "计算机网络",
+      "term": "QUIC",
+      "full": "QUIC",
+      "zh": "快速 UDP 互联网连接",
+      "desc": "基于 UDP 的传输协议，支持加密、多路复用和快速握手，HTTP/3 使用它。",
+      "example": "弱网下 QUIC 恢复连接通常更快。"
+    },
+    {
+      "id": "i-advanced-tcp-bbr",
+      "category": "it",
+      "domain": "network",
+      "domainName": "计算机网络",
+      "term": "TCP BBR",
+      "full": "Bottleneck Bandwidth and Round-trip Time",
+      "zh": "TCP BBR 拥塞控制",
+      "desc": "根据瓶颈带宽和往返时间估计网络容量，主动控制发送速率。",
+      "example": "跨国传输时 BBR 往往比传统算法更稳。"
+    },
+    {
+      "id": "i-advanced-bgp",
+      "category": "it",
+      "domain": "network",
+      "domainName": "计算机网络",
+      "term": "BGP",
+      "full": "Border Gateway Protocol",
+      "zh": "边界网关协议",
+      "desc": "互联网自治系统之间交换路由信息的协议。",
+      "example": "运营商和云厂商靠 BGP 决定流量走向。"
+    },
+    {
+      "id": "i-advanced-anycast",
+      "category": "it",
+      "domain": "network",
+      "domainName": "计算机网络",
+      "term": "Anycast",
+      "full": "Anycast",
+      "zh": "任播",
+      "desc": "多个地点使用同一 IP，用户请求自动路由到较近节点。",
+      "example": "DNS 和 CDN 常用 Anycast 提升速度和容灾。"
+    },
+    {
+      "id": "i-advanced-lsm-tree",
+      "category": "it",
+      "domain": "db",
+      "domainName": "数据库",
+      "term": "LSM Tree",
+      "full": "Log-Structured Merge Tree",
+      "zh": "日志结构合并树",
+      "desc": "写入先进内存和日志，再批量合并到磁盘，写性能强。",
+      "example": "LevelDB、RocksDB、Cassandra 常用 LSM Tree。"
+    },
+    {
+      "id": "i-advanced-raft",
+      "category": "it",
+      "domain": "db",
+      "domainName": "数据库",
+      "term": "Raft",
+      "full": "Raft Consensus Algorithm",
+      "zh": "Raft 共识算法",
+      "desc": "让分布式节点对日志顺序达成一致，包含选举和日志复制。",
+      "example": "etcd、Consul 等系统使用 Raft。"
+    },
+    {
+      "id": "i-advanced-cap",
+      "category": "it",
+      "domain": "db",
+      "domainName": "数据库",
+      "term": "CAP",
+      "full": "Consistency, Availability, Partition Tolerance",
+      "zh": "一致性、可用性、分区容错",
+      "desc": "分布式系统在网络分区时，无法同时保证强一致和可用。",
+      "example": "设计系统时要在一致性和可用性间取舍。"
+    },
+    {
+      "id": "i-advanced-consistent-hashing",
+      "category": "it",
+      "domain": "db",
+      "domainName": "数据库",
+      "term": "Consistent Hashing",
+      "full": "Consistent Hashing",
+      "zh": "一致性哈希",
+      "desc": "节点增减时只迁移少量数据，常用于分布式缓存和分片。",
+      "example": "加一台缓存服务器，不必全部重新分配。"
+    },
+    {
+      "id": "i-advanced-cache-penetration-breakdown-avalanche",
+      "category": "it",
+      "domain": "web",
+      "domainName": "Web与云",
+      "term": "Cache Penetration / Breakdown / Avalanche",
+      "full": "Cache Penetration / Breakdown / Avalanche",
+      "zh": "缓存穿透 / 击穿 / 雪崩",
+      "desc": "穿透是查不存在数据；击穿是热点 key 过期；雪崩是大量 key 同时失效。",
+      "example": "防护方法包括布隆过滤器、互斥锁、随机过期时间。"
+    },
+    {
+      "id": "i-advanced-distributed-lock",
+      "category": "it",
+      "domain": "web",
+      "domainName": "Web与云",
+      "term": "Distributed Lock",
+      "full": "Distributed Lock",
+      "zh": "分布式锁",
+      "desc": "跨多台机器协调同一资源只被一个任务处理。",
+      "example": "定时任务多实例部署时，防止重复执行。"
+    },
+    {
+      "id": "i-advanced-saga",
+      "category": "it",
+      "domain": "web",
+      "domainName": "Web与云",
+      "term": "Saga",
+      "full": "Saga Pattern",
+      "zh": "Saga 分布式事务模式",
+      "desc": "把长事务拆成多个本地事务，失败时用补偿动作回滚。",
+      "example": "下单、扣库存、发券跨服务时常用 Saga。"
+    },
+    {
+      "id": "i-advanced-eventual-consistency",
+      "category": "it",
+      "domain": "web",
+      "domainName": "Web与云",
+      "term": "Eventual Consistency",
+      "full": "Eventual Consistency",
+      "zh": "最终一致性",
+      "desc": "数据暂时不一致，但过一段时间后会收敛一致。",
+      "example": "点赞数、关注数常可接受最终一致。"
+    },
+    {
+      "id": "i-advanced-attention",
+      "category": "it",
+      "domain": "ai",
+      "domainName": "AI人工智能",
+      "term": "Attention",
+      "full": "Attention Mechanism",
+      "zh": "注意力机制",
+      "desc": "模型计算每个词应该关注其他哪些词，从而理解上下文关系。",
+      "example": "Transformer 的核心就是自注意力。"
+    },
+    {
+      "id": "i-advanced-kv-cache",
+      "category": "it",
+      "domain": "ai",
+      "domainName": "AI人工智能",
+      "term": "KV Cache",
+      "full": "Key-Value Cache",
+      "zh": "键值缓存",
+      "desc": "大模型生成时缓存已算过的 Key 和 Value，避免重复计算。",
+      "example": "长文本生成速度和显存占用都受 KV Cache 影响。"
+    },
+    {
+      "id": "i-advanced-lora",
+      "category": "it",
+      "domain": "ai",
+      "domainName": "AI人工智能",
+      "term": "LoRA",
+      "full": "Low-Rank Adaptation",
+      "zh": "低秩适配微调",
+      "desc": "只训练少量低秩参数来适配大模型，成本低、易切换。",
+      "example": "给模型加行业风格时常用 LoRA。"
+    },
+    {
+      "id": "i-advanced-quantization",
+      "category": "it",
+      "domain": "ai",
+      "domainName": "AI人工智能",
+      "term": "Quantization",
+      "full": "Quantization",
+      "zh": "模型量化",
+      "desc": "把模型参数从高精度压到低精度，减少显存和推理成本。",
+      "example": "FP16 压到 INT8，速度更快但精度可能略降。"
+    },
+    {
+      "id": "i-advanced-crdt",
+      "category": "it",
+      "domain": "engineering",
+      "domainName": "软件工程与安全",
+      "term": "CRDT",
+      "full": "Conflict-Free Replicated Data Type",
+      "zh": "无冲突复制数据类型",
+      "desc": "多端同时修改后能自动合并一致的数据结构。",
+      "example": "协同编辑、离线同步常用 CRDT 思想。"
+    },
+    {
+      "id": "i-advanced-vector-clock",
+      "category": "it",
+      "domain": "engineering",
+      "domainName": "软件工程与安全",
+      "term": "Vector Clock",
+      "full": "Vector Clock",
+      "zh": "向量时钟",
+      "desc": "用一组计数器记录分布式事件的因果关系。",
+      "example": "判断两个更新谁先谁后、是否并发。"
+    },
+    {
+      "id": "i-advanced-chaos-engineering",
+      "category": "it",
+      "domain": "engineering",
+      "domainName": "软件工程与安全",
+      "term": "Chaos Engineering",
+      "full": "Chaos Engineering",
+      "zh": "混沌工程",
+      "desc": "主动注入故障，验证系统在异常下是否仍稳定。",
+      "example": "随机杀掉实例，看服务能否自动恢复。"
+    },
+    {
+      "id": "i-advanced-sre",
+      "category": "it",
+      "domain": "engineering",
+      "domainName": "软件工程与安全",
+      "term": "SRE",
+      "full": "Site Reliability Engineering",
+      "zh": "站点可靠性工程",
+      "desc": "用工程方法保障系统可靠性，关注 SLO、错误预算和自动化运维。",
+      "example": "SRE 不只救火，更要减少重复故障。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "i-advanced-q01",
+      "domain": "ds",
+      "domainName": "数据结构",
+      "question": "布隆过滤器为什么会误判？",
+      "answer": "因为不同元素可能映射到相同位组合，位都被置 1 时会误以为存在。",
+      "detail": "它只能说可能存在或一定不存在。"
+    },
+    {
+      "id": "i-advanced-q02",
+      "domain": "ds",
+      "domainName": "数据结构",
+      "question": "跳表为什么能替代平衡树？",
+      "answer": "多层索引让查找跳过大量节点，平均复杂度接近 O(log n)。",
+      "detail": "实现比红黑树简单。"
+    },
+    {
+      "id": "i-advanced-q03",
+      "domain": "org",
+      "domainName": "计算机组成",
+      "question": "分支预测失败为什么慢？",
+      "answer": "CPU 已经提前执行了错误路径，失败后要清空流水线重来。",
+      "detail": "热点代码要减少不可预测分支。"
+    },
+    {
+      "id": "i-advanced-q04",
+      "domain": "org",
+      "domainName": "计算机组成",
+      "question": "NUMA 对性能有什么影响？",
+      "answer": "访问远端内存延迟更高，线程和内存不在同一节点会变慢。",
+      "detail": "高性能服务要做 CPU 和内存亲和。"
+    },
+    {
+      "id": "i-advanced-q05",
+      "domain": "os",
+      "domainName": "操作系统",
+      "question": "eBPF 适合做什么？",
+      "answer": "在内核里做观测、网络过滤、安全监控，几乎不用改内核。",
+      "detail": "它让系统可观测性大幅增强。"
+    },
+    {
+      "id": "i-advanced-q06",
+      "domain": "os",
+      "domainName": "操作系统",
+      "question": "无锁编程为什么难？",
+      "answer": "要处理原子操作、内存顺序和 ABA 等问题。",
+      "detail": "性能高，但正确性很难保证。"
+    },
+    {
+      "id": "i-advanced-q07",
+      "domain": "network",
+      "domainName": "计算机网络",
+      "question": "QUIC 为什么基于 UDP？",
+      "answer": "为了绕开 TCP 在内核中的限制，快速实现加密、多路复用和连接迁移。",
+      "detail": "HTTP/3 建立在 QUIC 之上。"
+    },
+    {
+      "id": "i-advanced-q08",
+      "domain": "network",
+      "domainName": "计算机网络",
+      "question": "Anycast 如何提升可用性？",
+      "answer": "同一 IP 多地部署，故障节点撤路由后流量自动去其他节点。",
+      "detail": "DNS 根服务器大量使用 Anycast。"
+    },
+    {
+      "id": "i-advanced-q09",
+      "domain": "db",
+      "domainName": "数据库",
+      "question": "CAP 定理真正提醒什么？",
+      "answer": "网络分区发生时，必须在一致性和可用性之间取舍。",
+      "detail": "不是三选二口号，而是故障时做选择。"
+    },
+    {
+      "id": "i-advanced-q10",
+      "domain": "db",
+      "domainName": "数据库",
+      "question": "LSM 树为什么写快读可能慢？",
+      "answer": "写入先追加和合并，读时可能要查多个层级文件。",
+      "detail": "适合写多读少或可接受读放大场景。"
+    },
+    {
+      "id": "i-advanced-q11",
+      "domain": "web",
+      "domainName": "Web与云",
+      "question": "缓存雪崩怎么防？",
+      "answer": "过期时间加随机、热点数据永不过期或提前刷新、限流降级。",
+      "detail": "不要让大量 key 同一秒失效。"
+    },
+    {
+      "id": "i-advanced-q12",
+      "domain": "web",
+      "domainName": "Web与云",
+      "question": "分布式锁要注意什么？",
+      "answer": "要防锁过期、重复释放、时钟问题和误删别人的锁。",
+      "detail": "锁要带唯一标识并设置合理超时。"
+    },
+    {
+      "id": "i-advanced-q13",
+      "domain": "ai",
+      "domainName": "AI人工智能",
+      "question": "KV Cache 为什么占显存？",
+      "answer": "每个 token 的 Key 和 Value 都要保存，上下文越长占用越大。",
+      "detail": "长上下文推理贵，KV Cache 是主因之一。"
+    },
+    {
+      "id": "i-advanced-q14",
+      "domain": "ai",
+      "domainName": "AI人工智能",
+      "question": "LoRA 为什么便宜？",
+      "answer": "它冻结原模型，只训练少量低秩参数。",
+      "detail": "适合快速适配风格和任务。"
+    },
+    {
+      "id": "i-advanced-q15",
+      "domain": "engineering",
+      "domainName": "软件工程与安全",
+      "question": "CRDT 解决什么问题？",
+      "answer": "多端离线同时修改后，合并时自动得到一致结果。",
+      "detail": "协同编辑和离线同步常用。"
+    },
+    {
+      "id": "i-advanced-q16",
+      "domain": "engineering",
+      "domainName": "软件工程与安全",
+      "question": "混沌工程的价值是什么？",
+      "answer": "在可控条件下提前暴露系统弱点，而不是等真实故障。",
+      "detail": "先有监控和回滚，再做故障注入。"
+    }
+  ],
+  "domains": [
+    {
+      "id": "ds",
+      "name": "数据结构"
+    },
+    {
+      "id": "org",
+      "name": "计算机组成"
+    },
+    {
+      "id": "os",
+      "name": "操作系统"
+    },
+    {
+      "id": "network",
+      "name": "计算机网络"
+    },
+    {
+      "id": "db",
+      "name": "数据库"
+    },
+    {
+      "id": "web",
+      "name": "Web与云"
+    },
+    {
+      "id": "ai",
+      "name": "AI人工智能"
+    },
+    {
+      "id": "engineering",
+      "name": "软件工程与安全"
+    }
+  ]
 }

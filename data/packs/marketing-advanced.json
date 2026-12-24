@@ -3,8 +3,404 @@
   "category": "marketing",
   "level": "advanced",
   "title": "营销 · 高级",
-  "status": "planned",
-  "description": "后续补充：增量测试、品牌资产、预算分配、数据建模等。",
-  "cards": [],
-  "questions": []
+  "status": "ready",
+  "description": "营销高级：增量、品牌资产、预算分配、增长飞轮与客户价值模型。",
+  "cards": [
+    {
+      "id": "m-advanced-incrementality",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Incrementality",
+      "full": "Incrementality",
+      "zh": "增量效果",
+      "desc": "广告真正额外带来的转化，而不是本来就会发生的转化。",
+      "example": "用留出组对比，才能知道广告到底多带来了多少订单。"
+    },
+    {
+      "id": "m-advanced-holdout-test",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Holdout Test",
+      "full": "Holdout Test",
+      "zh": "留出实验",
+      "desc": "故意让一部分人或地区不看广告，与看广告组对比真实增量。",
+      "example": "随机留出 10% 人群不投放，比较转化差异。"
+    },
+    {
+      "id": "m-advanced-saturation-curve",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Saturation Curve",
+      "full": "Saturation Curve",
+      "zh": "饱和曲线",
+      "desc": "预算增加到一定程度后，边际回报逐渐下降的曲线。",
+      "example": "预算翻倍但订单只涨 20%，说明接近饱和。"
+    },
+    {
+      "id": "m-advanced-programmatic-seo",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Programmatic SEO",
+      "full": "Programmatic SEO",
+      "zh": "程序化 SEO",
+      "desc": "用模板和数据批量生成大量长尾页面，覆盖细分搜索需求。",
+      "example": "按城市、行业、规格生成落地页，但内容必须有真实价值。"
+    },
+    {
+      "id": "m-advanced-share-of-search",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Share of Search",
+      "full": "Share of Search",
+      "zh": "搜索份额",
+      "desc": "你的品牌搜索量占品类品牌搜索总量的比例，常用来观察品牌需求。",
+      "example": "搜索份额上升，通常说明品牌被更多人主动想起。"
+    },
+    {
+      "id": "m-advanced-entity-seo",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Entity SEO",
+      "full": "Entity SEO",
+      "zh": "实体 SEO",
+      "desc": "让搜索引擎理解品牌、产品、人物等实体及其关系，而不只是关键词。",
+      "example": "统一品牌信息、结构化数据和权威引用有助于实体识别。"
+    },
+    {
+      "id": "m-advanced-marginal-cac",
+      "category": "marketing",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "term": "Marginal CAC",
+      "full": "Marginal Customer Acquisition Cost",
+      "zh": "边际获客成本",
+      "desc": "再多获得一个客户需要额外花的成本。",
+      "example": "平均 CAC 好看，不代表继续加预算还划算。"
+    },
+    {
+      "id": "m-advanced-payback-period",
+      "category": "marketing",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "term": "Payback Period",
+      "full": "CAC Payback Period",
+      "zh": "获客回本周期",
+      "desc": "一个客户带来的毛利覆盖获客成本需要多久。",
+      "example": "CAC 300 元、每月毛利 100 元，回本周期约 3 个月。"
+    },
+    {
+      "id": "m-advanced-pricing-power",
+      "category": "marketing",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "term": "Pricing Power",
+      "full": "Pricing Power",
+      "zh": "定价权",
+      "desc": "涨价后客户仍然愿意购买的能力，来自品牌、差异化和信任。",
+      "example": "有定价权的品牌不靠最低价竞争。"
+    },
+    {
+      "id": "m-advanced-pipeline-coverage",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "Pipeline Coverage",
+      "full": "Pipeline Coverage",
+      "zh": "销售管道覆盖率",
+      "desc": "当前销售机会金额与目标收入的倍数，用来判断目标是否够垫。",
+      "example": "目标 100 万，管道机会 300 万，覆盖率 3 倍。"
+    },
+    {
+      "id": "m-advanced-win-rate",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "Win Rate",
+      "full": "Win Rate",
+      "zh": "赢单率",
+      "desc": "已结束销售机会中，最终成交的比例。",
+      "example": "赢单率低可能不是流量问题，而是报价、信任或匹配问题。"
+    },
+    {
+      "id": "m-advanced-sales-cycle",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "Sales Cycle",
+      "full": "Sales Cycle",
+      "zh": "销售周期",
+      "desc": "从第一次接触到成交所需的时间。",
+      "example": "B2B 销售周期长，内容和跟进节奏要按月设计。"
+    },
+    {
+      "id": "m-advanced-mental-availability",
+      "category": "marketing",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "term": "Mental Availability",
+      "full": "Mental Availability",
+      "zh": "心智可得性",
+      "desc": "客户产生需求时，能不能第一时间想到你的品牌。",
+      "example": "不是只被看见，而是购买场景里被想起。"
+    },
+    {
+      "id": "m-advanced-distinctive-brand-assets",
+      "category": "marketing",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "term": "Distinctive Brand Assets",
+      "full": "Distinctive Brand Assets",
+      "zh": "品牌识别资产",
+      "desc": "颜色、字体、图形、口号等能让用户一眼认出品牌的资产。",
+      "example": "稳定的 Logo、配色和手绘线条都能沉淀识别。"
+    },
+    {
+      "id": "m-advanced-brand-equity",
+      "category": "marketing",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "term": "Brand Equity",
+      "full": "Brand Equity",
+      "zh": "品牌资产 / 品牌价值",
+      "desc": "品牌长期积累的认知、信任、偏好和溢价能力。",
+      "example": "同样产品，强品牌能卖更贵、转化更高。"
+    },
+    {
+      "id": "m-advanced-mmm",
+      "category": "marketing",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "term": "MMM",
+      "full": "Media Mix Modeling",
+      "zh": "媒体组合建模",
+      "desc": "用统计模型估算各渠道对销售的贡献，适合预算分配。",
+      "example": "当平台归因不可靠时，MMM 可看整体渠道效率。"
+    },
+    {
+      "id": "m-advanced-mta",
+      "category": "marketing",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "term": "MTA",
+      "full": "Multi-Touch Attribution",
+      "zh": "多触点归因",
+      "desc": "把转化功劳分配给用户接触过的多个渠道或广告。",
+      "example": "首触、末触、线性、时间衰减都是分配规则。"
+    },
+    {
+      "id": "m-advanced-cdp",
+      "category": "marketing",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "term": "CDP",
+      "full": "Customer Data Platform",
+      "zh": "客户数据平台",
+      "desc": "汇集多渠道客户数据，形成统一客户档案并用于运营。",
+      "example": "把网站、邮件、订单和客服数据合成一个人。"
+    },
+    {
+      "id": "m-advanced-growth-loop",
+      "category": "marketing",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "term": "Growth Loop",
+      "full": "Growth Loop",
+      "zh": "增长飞轮 / 增长循环",
+      "desc": "一个环节的产出反过来推动下一轮增长，形成自我强化。",
+      "example": "内容带来询盘，订单带来案例，案例又带来更多询盘。"
+    },
+    {
+      "id": "m-advanced-plg",
+      "category": "marketing",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "term": "PLG",
+      "full": "Product-Led Growth",
+      "zh": "产品驱动增长",
+      "desc": "靠产品体验本身获客、激活和扩张，而不是主要靠销售。",
+      "example": "免费试用、模板、分享功能都可成为 PLG 入口。"
+    },
+    {
+      "id": "m-advanced-network-effects",
+      "category": "marketing",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "term": "Network Effects",
+      "full": "Network Effects",
+      "zh": "网络效应",
+      "desc": "用户越多，产品对每个用户越有价值。",
+      "example": "平台、社区、市场类产品常有网络效应。"
+    },
+    {
+      "id": "m-advanced-ltv-cac",
+      "category": "marketing",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "term": "LTV:CAC",
+      "full": "Lifetime Value to CAC Ratio",
+      "zh": "客户价值与获客成本比",
+      "desc": "比较客户生命周期价值和获客成本，判断增长模型是否健康。",
+      "example": "比例太低说明获客太贵或客户价值太低。"
+    },
+    {
+      "id": "m-advanced-cohort-ltv",
+      "category": "marketing",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "term": "Cohort LTV",
+      "full": "Cohort Lifetime Value",
+      "zh": "同期群客户价值",
+      "desc": "按获客时间分组观察 LTV，判断新客户质量是否变好或变差。",
+      "example": "新渠道客户首单不错，但 90 天 LTV 可能很低。"
+    },
+    {
+      "id": "m-advanced-retention-economics",
+      "category": "marketing",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "term": "Retention Economics",
+      "full": "Retention Economics",
+      "zh": "留存经济学",
+      "desc": "留存率提升如何影响收入、利润和可承受获客成本。",
+      "example": "复购越强，越敢在前端投入获客。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m-advanced-q01",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "question": "怎么判断广告带来的是真增量？",
+      "answer": "用留出实验或地域实验，对比投放组和未投放组的真实差异。",
+      "detail": "平台归因不等于增量。"
+    },
+    {
+      "id": "m-advanced-q02",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "question": "预算越加 ROAS 越低，正常吗？",
+      "answer": "正常，说明边际人群质量下降或市场接近饱和。",
+      "detail": "看边际 CAC，而不是只看平均 ROAS。"
+    },
+    {
+      "id": "m-advanced-q03",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "question": "程序化 SEO 最大的风险是什么？",
+      "answer": "批量生成低质量重复页面，可能被搜索引擎降权。",
+      "detail": "每个页面都要有真实数据和独特价值。"
+    },
+    {
+      "id": "m-advanced-q04",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "question": "品牌搜索量为什么重要？",
+      "answer": "它反映用户主动想起品牌的程度，是品牌需求的信号。",
+      "detail": "广告停了品牌搜索还涨，说明品牌在沉淀。"
+    },
+    {
+      "id": "m-advanced-q05",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "question": "什么时候可以接受首单亏损？",
+      "answer": "当 LTV、复购和回本周期能覆盖首单亏损时。",
+      "detail": "不能只赌复购，要用同期群数据验证。"
+    },
+    {
+      "id": "m-advanced-q06",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "question": "定价权来自哪里？",
+      "answer": "来自差异化、品牌信任、稀缺性、服务和转换成本。",
+      "detail": "没有定价权时，只能拼价格和投放效率。"
+    },
+    {
+      "id": "m-advanced-q07",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "question": "销售管道覆盖率低意味着什么？",
+      "answer": "未来成交机会不足，目标大概率完不成。",
+      "detail": "要提前补管道，而不是月底才发现没单。"
+    },
+    {
+      "id": "m-advanced-q08",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "question": "赢单率低先改什么？",
+      "answer": "先复盘输单原因：价格、信任、需求匹配、竞品还是跟进速度。",
+      "detail": "不要只怪线索质量。"
+    },
+    {
+      "id": "m-advanced-q09",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "question": "心智可得性和曝光量有什么区别？",
+      "answer": "曝光是被看见，心智可得性是需求出现时被想起。",
+      "detail": "品牌建设要绑定购买场景。"
+    },
+    {
+      "id": "m-advanced-q10",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "question": "MMM 和平台归因有什么区别？",
+      "answer": "MMM 看整体渠道贡献，平台归因看平台自己记录的转化路径。",
+      "detail": "预算分配不能只听单个平台。"
+    },
+    {
+      "id": "m-advanced-q11",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "question": "增长飞轮和普通漏斗有什么区别？",
+      "answer": "漏斗是单向转化，飞轮是产出反哺下一轮增长。",
+      "detail": "案例、口碑、数据都能形成飞轮。"
+    },
+    {
+      "id": "m-advanced-q12",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "question": "LTV:CAC 太低怎么办？",
+      "answer": "要么降低 CAC，要么提高复购、客单价和毛利。",
+      "detail": "只压广告成本不解决客户价值问题。"
+    }
+  ],
+  "domains": [
+    {
+      "id": "ads",
+      "name": "投放广告"
+    },
+    {
+      "id": "seo",
+      "name": "SEO与内容"
+    },
+    {
+      "id": "ecommerce",
+      "name": "电商与DTC"
+    },
+    {
+      "id": "b2b",
+      "name": "B2B获客"
+    },
+    {
+      "id": "social",
+      "name": "社媒与品牌"
+    },
+    {
+      "id": "analytics",
+      "name": "数据分析"
+    },
+    {
+      "id": "growth",
+      "name": "增长与产品"
+    },
+    {
+      "id": "crm",
+      "name": "CRM与留存"
+    }
+  ]
 }

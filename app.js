@@ -6,6 +6,7 @@ const state = {
   category: 'marketing',
   level: 'beginner',
   type: 'all',
+  domain: 'all',
   mode: 'sequence',
 };
 
@@ -25,6 +26,7 @@ const els = {
   backDesc: $('backDesc'),
   exampleLabel: $('exampleLabel'),
   example: $('example'),
+  domainSelect: $('domainSelect'),
 };
 
 const levelName = { beginner: '初级', intermediate: '中级', advanced: '高级' };
@@ -43,7 +45,11 @@ function normalizeItems(pack) {
 function filteredItems() {
   if (!state.pack) return [];
   const all = normalizeItems(state.pack);
-  return state.type === 'all' ? all : all.filter((item) => item.kind === state.type);
+  return all.filter((item) => {
+    if (state.type !== 'all' && item.kind !== state.type) return false;
+    if (state.domain !== 'all' && item.domain !== state.domain) return false;
+    return true;
+  });
 }
 
 async function loadPack() {
@@ -59,10 +65,33 @@ async function loadPack() {
   const response = await fetch(`./${meta.file}`);
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   state.pack = await response.json();
+  populateDomains();
   state.items = filteredItems();
   state.index = 0;
   if (state.mode === 'random') pickRandom(false);
   render();
+}
+
+function populateDomains() {
+  const all = normalizeItems(state.pack);
+  const domains = state.pack.domains || [];
+  const previous = state.domain;
+  els.domainSelect.innerHTML = '';
+  const allOption = document.createElement('option');
+  allOption.value = 'all';
+  allOption.textContent = `全部领域（${all.length}）`;
+  els.domainSelect.appendChild(allOption);
+  domains.forEach((domain) => {
+    const count = all.filter((item) => item.domain === domain.id).length;
+    const option = document.createElement('option');
+    option.value = domain.id;
+    option.textContent = `${domain.name}（${count}）`;
+    els.domainSelect.appendChild(option);
+  });
+  state.domain = [...els.domainSelect.options].some((option) => option.value === previous)
+    ? previous
+    : 'all';
+  els.domainSelect.value = state.domain;
 }
 
 function current() {
@@ -71,7 +100,7 @@ function current() {
 
 function badgeText(item) {
   const base = `${categoryName[state.category]} · ${levelName[state.level]}`;
-  return item ? `${base} · ${item.kind === 'question' ? '问答' : '词卡'}` : base;
+  return item ? `${base} · ${item.domainName || ''} · ${item.kind === 'question' ? '问答' : '词卡'}` : base;
 }
 
 function render() {
@@ -180,6 +209,13 @@ $('randomBtn').addEventListener('click', () => pickRandom());
 bindTabs('[data-category]', 'category', loadPack);
 bindTabs('[data-level]', 'level', loadPack);
 bindTabs('[data-type]', 'type', async () => {
+  state.items = filteredItems();
+  state.index = 0;
+  if (state.mode === 'random') pickRandom(false);
+  render();
+});
+els.domainSelect.addEventListener('change', () => {
+  state.domain = els.domainSelect.value;
   state.items = filteredItems();
   state.index = 0;
   if (state.mode === 'random') pickRandom(false);

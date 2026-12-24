@@ -5,6 +5,7 @@
 - 方向：营销 / IT
 - 等级：初级 / 中级 / 高级
 - 内容：词卡 + 常见问题短答案
+- 领域：可按细分领域筛选
 - 模式：按顺序看 / 随机抽取
 - 点击卡片翻面
 
@@ -15,11 +16,37 @@
 | 词包 | 状态 | 内容 |
 | --- | --- | --- |
 | 营销 · 初级 | 已填充 | 40 张词卡 + 12 个问答 |
-| 营销 · 中级 | 预留 | 后续手动补充 |
-| 营销 · 高级 | 预留 | 后续手动补充 |
-| IT · 初级 | 已填充 | 40 张词卡 + 12 个问答 |
-| IT · 中级 | 预留 | 后续手动补充 |
-| IT · 高级 | 预留 | 后续手动补充 |
+| 营销 · 中级 | 已填充 | 35 张词卡 + 16 个问答 |
+| 营销 · 高级 | 已填充 | 24 张词卡 + 12 个问答 |
+| IT · 初级 | 已填充 | 48 张词卡 + 16 个问答 |
+| IT · 中级 | 已填充 | 40 张词卡 + 20 个问答 |
+| IT · 高级 | 已填充 | 32 张词卡 + 16 个问答 |
+
+## 领域分类
+
+营销方向：
+
+- 投放广告
+- SEO与内容
+- 电商与DTC
+- B2B获客
+- 社媒与品牌
+- 数据分析
+- 增长与产品
+- CRM与留存
+
+IT 方向：
+
+- 数据结构
+- 计算机组成
+- 操作系统
+- 计算机网络
+- 数据库
+- Web与云
+- AI人工智能
+- 软件工程与安全
+
+其中数据结构、计算机组成、操作系统、计算机网络对应考研 408 四大件。
 
 ## 文件结构
 
@@ -32,11 +59,11 @@
     ├── packs.json                         # 词包目录
     └── packs/
         ├── marketing-beginner.json        # 营销初级
-        ├── marketing-intermediate.json    # 营销中级（预留）
-        ├── marketing-advanced.json        # 营销高级（预留）
+        ├── marketing-intermediate.json    # 营销中级
+        ├── marketing-advanced.json        # 营销高级
         ├── it-beginner.json               # IT 初级
-        ├── it-intermediate.json           # IT 中级（预留）
-        └── it-advanced.json               # IT 高级（预留）
+        ├── it-intermediate.json           # IT 中级
+        └── it-advanced.json               # IT 高级
 ```
 
 ## 怎么补充词包
@@ -49,6 +76,8 @@
 {
   "id": "m-example",
   "category": "marketing",
+  "domain": "ads",
+  "domainName": "投放广告",
   "term": "EXAMPLE",
   "full": "Example Full Name",
   "zh": "中文意思",
@@ -62,6 +91,8 @@
 ```json
 {
   "id": "m-intermediate-q01",
+  "domain": "ads",
+  "domainName": "投放广告",
   "question": "这里写常见问题？",
   "answer": "这里写短答案。",
   "detail": "这里写一句补充说明或记忆钩子。"
@@ -94,7 +125,7 @@ python3 -m http.server 8000
 
 ## 后续升级方向
 
-- 中级 / 高级词包逐步填充
+- 中级 / 高级词包继续扩充
 - 考试模式：选择题、判断题、填空题
 - 错题本和复习提醒
 - 账号系统和跨设备学习进度

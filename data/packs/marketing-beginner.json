@@ -4,7 +4,7 @@
   "level": "beginner",
   "title": "营销 · 初级",
   "status": "ready",
-  "description": "先掌握投放、SEO、转化和客户价值等基础词。",
+  "description": "营销初级：按投放、SEO、电商、B2B、社媒、数据、增长、CRM分类。",
   "cards": [
     {
       "category": "marketing",
@@ -13,7 +13,9 @@
       "full": "Customer Acquisition Cost",
       "id": "m-cac",
       "term": "CAC",
-      "zh": "获客成本"
+      "zh": "获客成本",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -22,7 +24,9 @@
       "full": "Return on Ad Spend",
       "id": "m-roas",
       "term": "ROAS",
-      "zh": "广告支出回报率"
+      "zh": "广告支出回报率",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "category": "marketing",
@@ -31,7 +35,9 @@
       "full": "Return on Investment",
       "id": "m-roi",
       "term": "ROI",
-      "zh": "投资回报率"
+      "zh": "投资回报率",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -40,7 +46,9 @@
       "full": "Click-Through Rate",
       "id": "m-ctr",
       "term": "CTR",
-      "zh": "点击率"
+      "zh": "点击率",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "category": "marketing",
@@ -49,7 +57,9 @@
       "full": "Cost Per Click",
       "id": "m-cpc",
       "term": "CPC",
-      "zh": "单次点击成本"
+      "zh": "单次点击成本",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "category": "marketing",
@@ -58,7 +68,9 @@
       "full": "Cost Per Mille",
       "id": "m-cpm",
       "term": "CPM",
-      "zh": "千次展示成本"
+      "zh": "千次展示成本",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "category": "marketing",
@@ -67,7 +79,9 @@
       "full": "Cost Per Acquisition / Action",
       "id": "m-cpa",
       "term": "CPA",
-      "zh": "单次转化成本"
+      "zh": "单次转化成本",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "category": "marketing",
@@ -76,7 +90,9 @@
       "full": "Cost Per Lead",
       "id": "m-cpl",
       "term": "CPL",
-      "zh": "单条线索成本"
+      "zh": "单条线索成本",
+      "domain": "b2b",
+      "domainName": "B2B获客"
     },
     {
       "category": "marketing",
@@ -85,7 +101,9 @@
       "full": "Conversion Rate",
       "id": "m-cvr",
       "term": "CVR",
-      "zh": "转化率"
+      "zh": "转化率",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -94,7 +112,9 @@
       "full": "Average Order Value",
       "id": "m-aov",
       "term": "AOV",
-      "zh": "平均客单价"
+      "zh": "平均客单价",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC"
     },
     {
       "category": "marketing",
@@ -103,7 +123,9 @@
       "full": "Lifetime Value",
       "id": "m-ltv",
       "term": "LTV",
-      "zh": "客户生命周期价值"
+      "zh": "客户生命周期价值",
+      "domain": "crm",
+      "domainName": "CRM与留存"
     },
     {
       "category": "marketing",
@@ -112,7 +134,9 @@
       "full": "Average Revenue Per User",
       "id": "m-arpu",
       "term": "ARPU",
-      "zh": "每用户平均收入"
+      "zh": "每用户平均收入",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -121,7 +145,9 @@
       "full": "Monthly Recurring Revenue",
       "id": "m-mrr",
       "term": "MRR",
-      "zh": "月经常性收入"
+      "zh": "月经常性收入",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -130,7 +156,9 @@
       "full": "Annual Recurring Revenue",
       "id": "m-arr",
       "term": "ARR",
-      "zh": "年经常性收入"
+      "zh": "年经常性收入",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -139,7 +167,9 @@
       "full": "Daily / Monthly Active Users",
       "id": "m-dau-mau",
       "term": "DAU / MAU",
-      "zh": "日活 / 月活用户"
+      "zh": "日活 / 月活用户",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -148,7 +178,9 @@
       "full": "Gross Merchandise Volume",
       "id": "m-gmv",
       "term": "GMV",
-      "zh": "商品交易总额"
+      "zh": "商品交易总额",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC"
     },
     {
       "category": "marketing",
@@ -157,7 +189,9 @@
       "full": "Marketing Efficiency Ratio",
       "id": "m-mer",
       "term": "MER",
-      "zh": "营销效率比"
+      "zh": "营销效率比",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -166,7 +200,9 @@
       "full": "Search Engine Optimization",
       "id": "m-seo",
       "term": "SEO",
-      "zh": "搜索引擎优化"
+      "zh": "搜索引擎优化",
+      "domain": "seo",
+      "domainName": "SEO与内容"
     },
     {
       "category": "marketing",
@@ -175,7 +211,9 @@
       "full": "Search Engine Marketing",
       "id": "m-sem",
       "term": "SEM",
-      "zh": "搜索引擎营销"
+      "zh": "搜索引擎营销",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "category": "marketing",
@@ -184,7 +222,9 @@
       "full": "Pay Per Click",
       "id": "m-ppc",
       "term": "PPC",
-      "zh": "按点击付费"
+      "zh": "按点击付费",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "category": "marketing",
@@ -193,7 +233,9 @@
       "full": "Search Engine Results Page",
       "id": "m-serp",
       "term": "SERP",
-      "zh": "搜索结果页"
+      "zh": "搜索结果页",
+      "domain": "seo",
+      "domainName": "SEO与内容"
     },
     {
       "category": "marketing",
@@ -202,7 +244,9 @@
       "full": "Urchin Tracking Module",
       "id": "m-utm",
       "term": "UTM",
-      "zh": "链接追踪参数"
+      "zh": "链接追踪参数",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -211,7 +255,9 @@
       "full": "Google Analytics 4",
       "id": "m-ga4",
       "term": "GA4",
-      "zh": "Google 分析 4"
+      "zh": "Google 分析 4",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "category": "marketing",
@@ -220,7 +266,9 @@
       "full": "Google Search Console",
       "id": "m-gsc",
       "term": "GSC",
-      "zh": "Google 搜索控制台"
+      "zh": "Google 搜索控制台",
+      "domain": "seo",
+      "domainName": "SEO与内容"
     },
     {
       "category": "marketing",
@@ -229,7 +277,9 @@
       "full": "Customer Relationship Management",
       "id": "m-crm",
       "term": "CRM",
-      "zh": "客户关系管理"
+      "zh": "客户关系管理",
+      "domain": "crm",
+      "domainName": "CRM与留存"
     },
     {
       "category": "marketing",
@@ -238,7 +288,9 @@
       "full": "Call To Action",
       "id": "m-cta",
       "term": "CTA",
-      "zh": "行动号召"
+      "zh": "行动号召",
+      "domain": "growth",
+      "domainName": "增长与产品"
     },
     {
       "category": "marketing",
@@ -247,7 +299,9 @@
       "full": "User-Generated Content",
       "id": "m-ugc",
       "term": "UGC",
-      "zh": "用户生成内容"
+      "zh": "用户生成内容",
+      "domain": "social",
+      "domainName": "社媒与品牌"
     },
     {
       "category": "marketing",
@@ -256,7 +310,9 @@
       "full": "Key Opinion Leader / Consumer",
       "id": "m-kol-koc",
       "term": "KOL / KOC",
-      "zh": "关键意见领袖 / 关键意见消费者"
+      "zh": "关键意见领袖 / 关键意见消费者",
+      "domain": "social",
+      "domainName": "社媒与品牌"
     },
     {
       "category": "marketing",
@@ -265,7 +321,9 @@
       "full": "Direct To Consumer",
       "id": "m-dtc",
       "term": "DTC",
-      "zh": "直达消费者"
+      "zh": "直达消费者",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC"
     },
     {
       "category": "marketing",
@@ -274,7 +332,9 @@
       "full": "Business to Business / Consumer",
       "id": "m-b2b-b2c",
       "term": "B2B / B2C",
-      "zh": "企业对企业 / 企业对消费者"
+      "zh": "企业对企业 / 企业对消费者",
+      "domain": "b2b",
+      "domainName": "B2B获客"
     },
     {
       "category": "marketing",
@@ -283,7 +343,9 @@
       "full": "Ideal Customer Profile",
       "id": "m-icp",
       "term": "ICP",
-      "zh": "理想客户画像"
+      "zh": "理想客户画像",
+      "domain": "b2b",
+      "domainName": "B2B获客"
     },
     {
       "category": "marketing",
@@ -292,7 +354,9 @@
       "full": "Marketing / Sales Qualified Lead",
       "id": "m-mql-sql",
       "term": "MQL / SQL",
-      "zh": "营销合格线索 / 销售合格线索"
+      "zh": "营销合格线索 / 销售合格线索",
+      "domain": "b2b",
+      "domainName": "B2B获客"
     },
     {
       "category": "marketing",
@@ -301,7 +365,9 @@
       "full": "Total / Serviceable Available / Obtainable Market",
       "id": "m-tam-sam-som",
       "term": "TAM / SAM / SOM",
-      "zh": "总市场 / 可服务市场 / 可获得市场"
+      "zh": "总市场 / 可服务市场 / 可获得市场",
+      "domain": "growth",
+      "domainName": "增长与产品"
     },
     {
       "category": "marketing",
@@ -310,7 +376,9 @@
       "full": "Net Promoter Score",
       "id": "m-nps",
       "term": "NPS",
-      "zh": "净推荐值"
+      "zh": "净推荐值",
+      "domain": "crm",
+      "domainName": "CRM与留存"
     },
     {
       "category": "marketing",
@@ -319,7 +387,9 @@
       "full": "Product-Market Fit",
       "id": "m-pmf",
       "term": "PMF",
-      "zh": "产品市场契合"
+      "zh": "产品市场契合",
+      "domain": "growth",
+      "domainName": "增长与产品"
     },
     {
       "category": "marketing",
@@ -328,7 +398,9 @@
       "full": "Conversion Rate Optimization",
       "id": "m-cro",
       "term": "CRO",
-      "zh": "转化率优化"
+      "zh": "转化率优化",
+      "domain": "growth",
+      "domainName": "增长与产品"
     },
     {
       "category": "marketing",
@@ -337,7 +409,9 @@
       "full": "Stock Keeping Unit",
       "id": "m-sku",
       "term": "SKU",
-      "zh": "库存单位"
+      "zh": "库存单位",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC"
     },
     {
       "category": "marketing",
@@ -346,7 +420,9 @@
       "full": "Email Direct Marketing",
       "id": "m-edm",
       "term": "EDM",
-      "zh": "电子邮件营销"
+      "zh": "电子邮件营销",
+      "domain": "crm",
+      "domainName": "CRM与留存"
     },
     {
       "category": "marketing",
@@ -355,7 +431,9 @@
       "full": "Churn Rate",
       "id": "m-churn",
       "term": "Churn Rate",
-      "zh": "流失率"
+      "zh": "流失率",
+      "domain": "crm",
+      "domainName": "CRM与留存"
     },
     {
       "category": "marketing",
@@ -364,7 +442,9 @@
       "full": "Attribution",
       "id": "m-attribution",
       "term": "Attribution",
-      "zh": "归因"
+      "zh": "归因",
+      "domain": "analytics",
+      "domainName": "数据分析"
     }
   ],
   "questions": [
@@ -372,73 +452,131 @@
       "id": "m-beginner-q01",
       "question": "ROAS 很高，就一定赚钱吗？",
       "answer": "不一定。ROAS 只看广告收入和广告支出，还没扣产品成本、运费、退款和平台费。",
-      "detail": "判断是否赚钱还要看毛利、CAC、LTV 和实际利润。"
+      "detail": "判断是否赚钱还要看毛利、CAC、LTV 和实际利润。",
+      "domain": "ads",
+      "domainName": "投放广告"
     },
     {
       "id": "m-beginner-q02",
       "question": "CAC 和 CPA 有什么区别？",
       "answer": "CAC 是获得一个新客户的成本；CPA 是一次转化动作的成本，转化不一定等于新客户。",
-      "detail": "提交询盘可以算一次 CPA，但只有真正成为客户后才进入 CAC。"
+      "detail": "提交询盘可以算一次 CPA，但只有真正成为客户后才进入 CAC。",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "id": "m-beginner-q03",
       "question": "CTR 很高，但没有转化，先查什么？",
       "answer": "先查流量是否精准、落地页是否承接、价格和信任信息是否清楚、CTA 是否明确。",
-      "detail": "点击高说明素材吸引人，没转化通常是页面或人群匹配出了问题。"
+      "detail": "点击高说明素材吸引人，没转化通常是页面或人群匹配出了问题。",
+      "domain": "growth",
+      "domainName": "增长与产品"
     },
     {
       "id": "m-beginner-q04",
       "question": "SEO 和 SEM 有什么区别？",
       "answer": "SEO 是靠自然排名获得流量；SEM 广义包含搜索营销，日常常指付费搜索广告。",
-      "detail": "SEO 慢但长期，搜索广告快但持续花钱。"
+      "detail": "SEO 慢但长期，搜索广告快但持续花钱。",
+      "domain": "seo",
+      "domainName": "SEO与内容"
     },
     {
       "id": "m-beginner-q05",
       "question": "为什么 LTV 要和 CAC 一起看？",
       "answer": "因为只看获客成本无法判断划不划算，还要看客户一辈子能带来多少价值。",
-      "detail": "LTV 明显高于 CAC，获客模型才更健康。"
+      "detail": "LTV 明显高于 CAC，获客模型才更健康。",
+      "domain": "crm",
+      "domainName": "CRM与留存"
     },
     {
       "id": "m-beginner-q06",
       "question": "B2B 和 B2C 的内容打法有什么不同？",
       "answer": "B2B 更重专业、案例、规格、信任和决策链；B2C 更重情绪、场景、价格和即时转化。",
-      "detail": "B2B 决策慢，内容要帮客户降低采购风险。"
+      "detail": "B2B 决策慢，内容要帮客户降低采购风险。",
+      "domain": "b2b",
+      "domainName": "B2B获客"
     },
     {
       "id": "m-beginner-q07",
       "question": "UTM 是干什么的？",
       "answer": "UTM 是加在链接上的来源标记，用来区分流量来自哪个渠道、活动或素材。",
-      "detail": "例如 utm_source=instagram&utm_medium=social。"
+      "detail": "例如 utm_source=instagram&utm_medium=social。",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "id": "m-beginner-q08",
       "question": "GA4 和 GSC 有什么区别？",
       "answer": "GA4 看用户进站后的行为；GSC 看网站在 Google 搜索里的曝光、点击和关键词。",
-      "detail": "一个看站内行为，一个看搜索表现。"
+      "detail": "一个看站内行为，一个看搜索表现。",
+      "domain": "analytics",
+      "domainName": "数据分析"
     },
     {
       "id": "m-beginner-q09",
       "question": "自然流量和付费流量有什么区别？",
       "answer": "自然流量来自搜索、社媒等非直接付费渠道；付费流量是花钱买来的点击或曝光。",
-      "detail": "自然流量慢但可沉淀，付费流量快但停投就停。"
+      "detail": "自然流量慢但可沉淀，付费流量快但停投就停。",
+      "domain": "growth",
+      "domainName": "增长与产品"
     },
     {
       "id": "m-beginner-q10",
       "question": "转化率低，应该先改流量还是页面？",
       "answer": "先确认流量是否精准，再看页面承接。流量不对，页面再好也难转化。",
-      "detail": "常见顺序：人群 → 承诺一致性 → 价格/信任 → CTA → 表单摩擦。"
+      "detail": "常见顺序：人群 → 承诺一致性 → 价格/信任 → CTA → 表单摩擦。",
+      "domain": "growth",
+      "domainName": "增长与产品"
     },
     {
       "id": "m-beginner-q11",
       "question": "KOL 和 KOC 应该怎么选？",
       "answer": "KOL 适合借影响力和专业背书；KOC 适合真实口碑和种草信任。",
-      "detail": "预算有限时，多个真实 KOC 有时比一个大 KOL 更有效。"
+      "detail": "预算有限时，多个真实 KOC 有时比一个大 KOL 更有效。",
+      "domain": "social",
+      "domainName": "社媒与品牌"
     },
     {
       "id": "m-beginner-q12",
       "question": "为什么归因不能只看最后一次点击？",
       "answer": "因为用户通常被多个触点影响，最后一次点击只是临门一脚。",
-      "detail": "只看最后点击，会低估社媒、内容和品牌曝光的作用。"
+      "detail": "只看最后点击，会低估社媒、内容和品牌曝光的作用。",
+      "domain": "analytics",
+      "domainName": "数据分析"
+    }
+  ],
+  "domains": [
+    {
+      "id": "analytics",
+      "name": "数据分析"
+    },
+    {
+      "id": "ads",
+      "name": "投放广告"
+    },
+    {
+      "id": "b2b",
+      "name": "B2B获客"
+    },
+    {
+      "id": "ecommerce",
+      "name": "电商与DTC"
+    },
+    {
+      "id": "crm",
+      "name": "CRM与留存"
+    },
+    {
+      "id": "seo",
+      "name": "SEO与内容"
+    },
+    {
+      "id": "growth",
+      "name": "增长与产品"
+    },
+    {
+      "id": "social",
+      "name": "社媒与品牌"
     }
   ]
 }

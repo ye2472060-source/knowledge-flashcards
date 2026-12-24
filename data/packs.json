@@ -5,32 +5,134 @@
     "level": "beginner",
     "title": "营销 · 初级",
     "status": "ready",
-    "description": "先掌握投放、SEO、转化和客户价值等基础词。",
+    "description": "营销初级：按投放、SEO、电商、B2B、社媒、数据、增长、CRM分类。",
     "file": "data/packs/marketing-beginner.json",
     "cardCount": 40,
-    "questionCount": 12
+    "questionCount": 12,
+    "domains": [
+      {
+        "id": "analytics",
+        "name": "数据分析"
+      },
+      {
+        "id": "ads",
+        "name": "投放广告"
+      },
+      {
+        "id": "b2b",
+        "name": "B2B获客"
+      },
+      {
+        "id": "ecommerce",
+        "name": "电商与DTC"
+      },
+      {
+        "id": "crm",
+        "name": "CRM与留存"
+      },
+      {
+        "id": "seo",
+        "name": "SEO与内容"
+      },
+      {
+        "id": "growth",
+        "name": "增长与产品"
+      },
+      {
+        "id": "social",
+        "name": "社媒与品牌"
+      }
+    ]
   },
   {
     "id": "marketing-intermediate",
     "category": "marketing",
     "level": "intermediate",
     "title": "营销 · 中级",
-    "status": "planned",
-    "description": "后续补充：归因模型、增长实验、渠道组合、单位经济等。",
+    "status": "ready",
+    "description": "营销中级：投放优化、SEO内容、电商、B2B、社媒品牌、数据增长与CRM。",
     "file": "data/packs/marketing-intermediate.json",
-    "cardCount": 0,
-    "questionCount": 0
+    "cardCount": 35,
+    "questionCount": 16,
+    "domains": [
+      {
+        "id": "ads",
+        "name": "投放广告"
+      },
+      {
+        "id": "seo",
+        "name": "SEO与内容"
+      },
+      {
+        "id": "ecommerce",
+        "name": "电商与DTC"
+      },
+      {
+        "id": "b2b",
+        "name": "B2B获客"
+      },
+      {
+        "id": "social",
+        "name": "社媒与品牌"
+      },
+      {
+        "id": "analytics",
+        "name": "数据分析"
+      },
+      {
+        "id": "growth",
+        "name": "增长与产品"
+      },
+      {
+        "id": "crm",
+        "name": "CRM与留存"
+      }
+    ]
   },
   {
     "id": "marketing-advanced",
     "category": "marketing",
     "level": "advanced",
     "title": "营销 · 高级",
-    "status": "planned",
-    "description": "后续补充：增量测试、品牌资产、预算分配、数据建模等。",
+    "status": "ready",
+    "description": "营销高级：增量、品牌资产、预算分配、增长飞轮与客户价值模型。",
     "file": "data/packs/marketing-advanced.json",
-    "cardCount": 0,
-    "questionCount": 0
+    "cardCount": 24,
+    "questionCount": 12,
+    "domains": [
+      {
+        "id": "ads",
+        "name": "投放广告"
+      },
+      {
+        "id": "seo",
+        "name": "SEO与内容"
+      },
+      {
+        "id": "ecommerce",
+        "name": "电商与DTC"
+      },
+      {
+        "id": "b2b",
+        "name": "B2B获客"
+      },
+      {
+        "id": "social",
+        "name": "社媒与品牌"
+      },
+      {
+        "id": "analytics",
+        "name": "数据分析"
+      },
+      {
+        "id": "growth",
+        "name": "增长与产品"
+      },
+      {
+        "id": "crm",
+        "name": "CRM与留存"
+      }
+    ]
   },
   {
     "id": "it-beginner",
@@ -38,31 +140,133 @@
     "level": "beginner",
     "title": "IT · 初级",
     "status": "ready",
-    "description": "先掌握域名、服务器、API、前端后端等基础词。",
+    "description": "IT初级：408四大件入门，加数据库、Web云、AI人工智能与软件工程。",
     "file": "data/packs/it-beginner.json",
-    "cardCount": 40,
-    "questionCount": 12
+    "cardCount": 48,
+    "questionCount": 16,
+    "domains": [
+      {
+        "id": "web",
+        "name": "Web与云"
+      },
+      {
+        "id": "network",
+        "name": "计算机网络"
+      },
+      {
+        "id": "engineering",
+        "name": "软件工程与安全"
+      },
+      {
+        "id": "db",
+        "name": "数据库"
+      },
+      {
+        "id": "org",
+        "name": "计算机组成"
+      },
+      {
+        "id": "os",
+        "name": "操作系统"
+      },
+      {
+        "id": "ds",
+        "name": "数据结构"
+      },
+      {
+        "id": "ai",
+        "name": "AI人工智能"
+      }
+    ]
   },
   {
     "id": "it-intermediate",
     "category": "it",
     "level": "intermediate",
     "title": "IT · 中级",
-    "status": "planned",
-    "description": "后续补充：部署、缓存、鉴权、安全、数据库设计等。",
+    "status": "ready",
+    "description": "IT中级：408四大件进阶，加数据库、Web云、AI与软件工程。",
     "file": "data/packs/it-intermediate.json",
-    "cardCount": 0,
-    "questionCount": 0
+    "cardCount": 40,
+    "questionCount": 20,
+    "domains": [
+      {
+        "id": "ds",
+        "name": "数据结构"
+      },
+      {
+        "id": "org",
+        "name": "计算机组成"
+      },
+      {
+        "id": "os",
+        "name": "操作系统"
+      },
+      {
+        "id": "network",
+        "name": "计算机网络"
+      },
+      {
+        "id": "db",
+        "name": "数据库"
+      },
+      {
+        "id": "web",
+        "name": "Web与云"
+      },
+      {
+        "id": "ai",
+        "name": "AI人工智能"
+      },
+      {
+        "id": "engineering",
+        "name": "软件工程与安全"
+      }
+    ]
   },
   {
     "id": "it-advanced",
     "category": "it",
     "level": "advanced",
     "title": "IT · 高级",
-    "status": "planned",
-    "description": "后续补充：分布式系统、高可用、性能优化、云架构等。",
+    "status": "ready",
+    "description": "IT高级：分布式、系统性能、网络协议、AI推理与可靠性工程。",
     "file": "data/packs/it-advanced.json",
-    "cardCount": 0,
-    "questionCount": 0
+    "cardCount": 32,
+    "questionCount": 16,
+    "domains": [
+      {
+        "id": "ds",
+        "name": "数据结构"
+      },
+      {
+        "id": "org",
+        "name": "计算机组成"
+      },
+      {
+        "id": "os",
+        "name": "操作系统"
+      },
+      {
+        "id": "network",
+        "name": "计算机网络"
+      },
+      {
+        "id": "db",
+        "name": "数据库"
+      },
+      {
+        "id": "web",
+        "name": "Web与云"
+      },
+      {
+        "id": "ai",
+        "name": "AI人工智能"
+      },
+      {
+        "id": "engineering",
+        "name": "软件工程与安全"
+      }
+    ]
   }
 ]

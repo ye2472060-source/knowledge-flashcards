@@ -44,6 +44,10 @@ h1 { margin: 0; font-size: clamp(30px, 8vw, 46px); line-height: 1.05; letter-spa
   color: var(--muted); font-size: 15px; font-weight: 800; white-space: nowrap;
 }
 .tab.active { background: var(--ink); color: #fff; }
+.domain-select {
+  width: 100%; min-height: 46px; border: 1px solid var(--line); border-radius: 999px;
+  padding: 0 16px; background: #fff; color: var(--ink); font-size: 16px; font-weight: 800;
+}
 .pack-info {
   display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
   margin: 18px 2px 0;

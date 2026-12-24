@@ -3,8 +3,557 @@
   "category": "marketing",
   "level": "intermediate",
   "title": "营销 · 中级",
-  "status": "planned",
-  "description": "后续补充：归因模型、增长实验、渠道组合、单位经济等。",
-  "cards": [],
-  "questions": []
+  "status": "ready",
+  "description": "营销中级：投放优化、SEO内容、电商、B2B、社媒品牌、数据增长与CRM。",
+  "cards": [
+    {
+      "id": "m-intermediate-frequency",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Frequency",
+      "full": "Ad Frequency",
+      "zh": "广告频次",
+      "desc": "同一用户平均看到广告的次数。频次太高容易疲劳，太低可能记不住。",
+      "example": "Frequency = 展示数 ÷ 触达人数。"
+    },
+    {
+      "id": "m-intermediate-creative-fatigue",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Creative Fatigue",
+      "full": "Creative Fatigue",
+      "zh": "素材疲劳",
+      "desc": "同一素材看太多次后，点击率下降、成本上升。",
+      "example": "CTR 持续下降且频次升高时，通常要换素材角度。"
+    },
+    {
+      "id": "m-intermediate-lookalike-audience",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Lookalike Audience",
+      "full": "Lookalike Audience",
+      "zh": "相似受众",
+      "desc": "平台根据已有客户特征，寻找行为和画像相似的新人群。",
+      "example": "用购买客户名单做种子，扩展相似人群。"
+    },
+    {
+      "id": "m-intermediate-retargeting",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Retargeting",
+      "full": "Retargeting",
+      "zh": "再营销",
+      "desc": "向已经访问、加购或互动过的人再次投放广告。",
+      "example": "看过产品没买的人，看到提醒广告。"
+    },
+    {
+      "id": "m-intermediate-capi",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "CAPI",
+      "full": "Conversions API",
+      "zh": "转化回传接口",
+      "desc": "把网站或线下转化事件从服务器回传给广告平台，弥补浏览器追踪丢失。",
+      "example": "用户付款后，服务器把 Purchase 事件发给 Meta。"
+    },
+    {
+      "id": "m-intermediate-budget-pacing",
+      "category": "marketing",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "term": "Budget Pacing",
+      "full": "Budget Pacing",
+      "zh": "预算消耗节奏",
+      "desc": "控制广告预算在一天或一个周期内均匀、合理地花完。",
+      "example": "上午就花完预算，可能错过晚上高转化时段。"
+    },
+    {
+      "id": "m-intermediate-keyword-intent",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Keyword Intent",
+      "full": "Keyword Intent",
+      "zh": "关键词意图",
+      "desc": "用户搜索背后的目的，常见有信息型、导航型、商业型和交易型。",
+      "example": "“best coffee grinder”是商业比较意图，“buy grinder”是交易意图。"
+    },
+    {
+      "id": "m-intermediate-topical-authority",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Topical Authority",
+      "full": "Topical Authority",
+      "zh": "主题权威度",
+      "desc": "网站围绕一个主题持续产出完整、互链内容后，搜索引擎更愿意信任它。",
+      "example": "磨豆机选购、清洁、参数、对比都覆盖，比只写一篇更强。"
+    },
+    {
+      "id": "m-intermediate-internal-linking",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Internal Linking",
+      "full": "Internal Linking",
+      "zh": "内链",
+      "desc": "同一网站页面之间互相链接，帮助用户和搜索引擎理解结构并传递权重。",
+      "example": "指南文章链到产品页，产品页链回指南。"
+    },
+    {
+      "id": "m-intermediate-backlink",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Backlink",
+      "full": "Backlink",
+      "zh": "外链",
+      "desc": "其他网站链接到你的页面，是搜索引擎判断可信度和权威的信号之一。",
+      "example": "行业媒体引用你的指南并给链接。"
+    },
+    {
+      "id": "m-intermediate-e-e-a-t",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "E-E-A-T",
+      "full": "Experience, Expertise, Authoritativeness, Trustworthiness",
+      "zh": "经验、专业、权威、可信",
+      "desc": "Google 评估内容质量的重要框架，尤其重视真实经验和可信度。",
+      "example": "写真实使用体验、作者信息和可验证来源。"
+    },
+    {
+      "id": "m-intermediate-schema-markup",
+      "category": "marketing",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "term": "Schema Markup",
+      "full": "Schema Markup",
+      "zh": "结构化数据标记",
+      "desc": "用代码告诉搜索引擎页面内容类型，如产品、FAQ、文章、评价。",
+      "example": "产品页加 Product Schema，可能展示价格和库存信息。"
+    },
+    {
+      "id": "m-intermediate-cart-abandonment",
+      "category": "marketing",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "term": "Cart Abandonment",
+      "full": "Cart Abandonment",
+      "zh": "弃购",
+      "desc": "用户把商品加入购物车但没有完成付款。",
+      "example": "弃购率 = 未完成订单的购物车 ÷ 创建的购物车。"
+    },
+    {
+      "id": "m-intermediate-contribution-margin",
+      "category": "marketing",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "term": "Contribution Margin",
+      "full": "Contribution Margin",
+      "zh": "贡献毛利",
+      "desc": "收入扣除产品、运费、支付费等变动成本后，剩下来覆盖固定成本和利润的部分。",
+      "example": "判断广告能不能打，不能只看收入，要看贡献毛利。"
+    },
+    {
+      "id": "m-intermediate-repeat-purchase-rate",
+      "category": "marketing",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "term": "Repeat Purchase Rate",
+      "full": "Repeat Purchase Rate",
+      "zh": "复购率",
+      "desc": "一段时间内再次购买的客户占总客户的比例。",
+      "example": "复购率高，LTV 通常更高，获客可承受成本也更高。"
+    },
+    {
+      "id": "m-intermediate-upsell-cross-sell",
+      "category": "marketing",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "term": "Upsell / Cross-sell",
+      "full": "Upsell / Cross-sell",
+      "zh": "升级销售 / 交叉销售",
+      "desc": "Upsell 是推荐更高配版本；Cross-sell 是推荐搭配商品。",
+      "example": "买磨豆机时推荐高配款是 Upsell，推荐清洁刷是 Cross-sell。"
+    },
+    {
+      "id": "m-intermediate-abm",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "ABM",
+      "full": "Account-Based Marketing",
+      "zh": "客户为本营销",
+      "desc": "围绕目标公司名单做定向内容和触达，而不是广撒网。",
+      "example": "先列 100 家目标品牌商，再逐家做内容和开发。"
+    },
+    {
+      "id": "m-intermediate-demand-generation",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "Demand Generation",
+      "full": "Demand Generation",
+      "zh": "需求生成",
+      "desc": "通过内容、活动和渠道创造市场需求，让客户意识到问题和解决方案。",
+      "example": "先教育客户为什么需要定制包装，再承接询盘。"
+    },
+    {
+      "id": "m-intermediate-lead-scoring",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "Lead Scoring",
+      "full": "Lead Scoring",
+      "zh": "线索评分",
+      "desc": "按公司匹配度和行为热度给线索打分，优先跟进更可能成交的人。",
+      "example": "看过报价页、公司规模匹配的线索分数更高。"
+    },
+    {
+      "id": "m-intermediate-intent-data",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "Intent Data",
+      "full": "Intent Data",
+      "zh": "意向数据",
+      "desc": "显示某家公司正在研究某类产品或问题的信号。",
+      "example": "某公司频繁搜索包装供应商，说明可能有采购意向。"
+    },
+    {
+      "id": "m-intermediate-rfq",
+      "category": "marketing",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "term": "RFQ",
+      "full": "Request for Quotation",
+      "zh": "询价请求",
+      "desc": "客户向供应商发出正式询价，要求报价格、交期和条件。",
+      "example": "B2B 客户发规格和数量让你报价，就是 RFQ。"
+    },
+    {
+      "id": "m-intermediate-engagement-rate",
+      "category": "marketing",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "term": "Engagement Rate",
+      "full": "Engagement Rate",
+      "zh": "互动率",
+      "desc": "点赞、评论、分享、保存等互动占触达或粉丝的比例。",
+      "example": "保存和分享通常比单纯点赞更能说明内容价值。"
+    },
+    {
+      "id": "m-intermediate-hook",
+      "category": "marketing",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "term": "Hook",
+      "full": "Hook",
+      "zh": "钩子",
+      "desc": "内容开头几秒抓住注意力的句子、画面或冲突点。",
+      "example": "“你的包装为什么看起来不像品牌？”就是 Hook。"
+    },
+    {
+      "id": "m-intermediate-social-proof",
+      "category": "marketing",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "term": "Social Proof",
+      "full": "Social Proof",
+      "zh": "社会证明",
+      "desc": "用评价、案例、用户数量、媒体报道等证明别人也信任你。",
+      "example": "客户开箱、复购、真实评价都属于社会证明。"
+    },
+    {
+      "id": "m-intermediate-positioning",
+      "category": "marketing",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "term": "Positioning",
+      "full": "Positioning",
+      "zh": "定位",
+      "desc": "在目标客户心里占据一个清晰位置：你是谁、为谁、解决什么、为什么选你。",
+      "example": "Pack4Brand 的定位不是工厂，而是灵活定制的包装服务商。"
+    },
+    {
+      "id": "m-intermediate-cohort",
+      "category": "marketing",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "term": "Cohort",
+      "full": "Cohort Analysis",
+      "zh": "同期群分析",
+      "desc": "把同一时间进入的一组用户放在一起，观察他们后续留存和收入变化。",
+      "example": "比较 1 月和 2 月新客户的复购率。"
+    },
+    {
+      "id": "m-intermediate-north-star-metric",
+      "category": "marketing",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "term": "North Star Metric",
+      "full": "North Star Metric",
+      "zh": "北极星指标",
+      "desc": "最能代表产品核心价值和长期增长的一个关键指标。",
+      "example": "电商可能看复购收入，B2B 可能看合格询盘到成交。"
+    },
+    {
+      "id": "m-intermediate-statistical-significance",
+      "category": "marketing",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "term": "Statistical Significance",
+      "full": "Statistical Significance",
+      "zh": "统计显著性",
+      "desc": "实验差异不太可能只是随机波动的程度。",
+      "example": "样本太小时，转化率差很多也可能只是偶然。"
+    },
+    {
+      "id": "m-intermediate-event-tracking",
+      "category": "marketing",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "term": "Event Tracking",
+      "full": "Event Tracking",
+      "zh": "事件追踪",
+      "desc": "记录用户在网站或 App 里的关键动作，如点击、加购、提交表单。",
+      "example": "没有事件追踪，就不知道用户在哪一步流失。"
+    },
+    {
+      "id": "m-intermediate-activation",
+      "category": "marketing",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "term": "Activation",
+      "full": "Activation",
+      "zh": "激活",
+      "desc": "新用户第一次真正体验到产品核心价值的时刻。",
+      "example": "注册不等于激活，完成第一次关键动作才算。"
+    },
+    {
+      "id": "m-intermediate-referral",
+      "category": "marketing",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "term": "Referral",
+      "full": "Referral",
+      "zh": "转介绍 / 裂变推荐",
+      "desc": "老用户把新用户带进来，通常靠口碑、奖励或分享机制。",
+      "example": "老客户推荐新品牌客户，可降低获客成本。"
+    },
+    {
+      "id": "m-intermediate-k-factor",
+      "category": "marketing",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "term": "K-factor",
+      "full": "Viral Coefficient",
+      "zh": "病毒系数",
+      "desc": "每个用户平均能带来多少新用户。",
+      "example": "K 大于 1 时，用户增长可能自我放大。"
+    },
+    {
+      "id": "m-intermediate-rfm",
+      "category": "marketing",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "term": "RFM",
+      "full": "Recency, Frequency, Monetary",
+      "zh": "最近购买、频率、金额",
+      "desc": "按最近一次购买、购买次数和消费金额给客户分层。",
+      "example": "高 RFM 客户值得重点维护，低 RFM 客户适合召回。"
+    },
+    {
+      "id": "m-intermediate-segmentation",
+      "category": "marketing",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "term": "Segmentation",
+      "full": "Customer Segmentation",
+      "zh": "客户分群",
+      "desc": "按行业、规模、行为、价值等把客户分成不同组，分别运营。",
+      "example": "新客户、复购客户、沉睡客户不该发同一封邮件。"
+    },
+    {
+      "id": "m-intermediate-deliverability",
+      "category": "marketing",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "term": "Deliverability",
+      "full": "Email Deliverability",
+      "zh": "邮件送达率",
+      "desc": "邮件成功进入收件箱而不是被拦截或进垃圾箱的能力。",
+      "example": "域名认证、名单质量和投诉率都会影响送达。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m-intermediate-q01",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "question": "广告 CTR 下降、CPC 上升，先看什么？",
+      "answer": "先看频次和素材疲劳，再看受众是否变窄、落地页是否变慢、竞价环境是否变贵。",
+      "detail": "不要一上来只加预算，先找成本上升原因。"
+    },
+    {
+      "id": "m-intermediate-q02",
+      "domain": "ads",
+      "domainName": "投放广告",
+      "question": "再营销为什么转化率高但量小？",
+      "answer": "因为人群已经有兴趣，意图强；但池子小，频次很快升高。",
+      "detail": "再营销适合收割，不适合单独承担规模增长。"
+    },
+    {
+      "id": "m-intermediate-q03",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "question": "关键词有搜索量就值得做吗？",
+      "answer": "不一定，还要看意图、竞争、商业价值和你能否做出更好内容。",
+      "detail": "低搜索量但高购买意图的词，可能更赚钱。"
+    },
+    {
+      "id": "m-intermediate-q04",
+      "domain": "seo",
+      "domainName": "SEO与内容",
+      "question": "内链最重要的作用是什么？",
+      "answer": "帮搜索引擎理解页面关系，并把权重和用户导向重要页面。",
+      "detail": "指南链产品页，分类页链核心文章。"
+    },
+    {
+      "id": "m-intermediate-q05",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "question": "弃购率高，优先优化什么？",
+      "answer": "先看运费和总价是否突然变高，再看结账步骤、支付方式和信任信息。",
+      "detail": "隐藏成本是弃购常见原因。"
+    },
+    {
+      "id": "m-intermediate-q06",
+      "domain": "ecommerce",
+      "domainName": "电商与DTC",
+      "question": "贡献毛利为什么比收入更重要？",
+      "answer": "因为收入没扣产品、运费、退款等变动成本，不能判断广告是否真赚钱。",
+      "detail": "ROAS 好看但贡献毛利为负，越投越亏。"
+    },
+    {
+      "id": "m-intermediate-q07",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "question": "B2B 线索多但成交少，问题可能在哪？",
+      "answer": "可能是 ICP 不准、线索质量低、跟进慢、报价不匹配或信任不足。",
+      "detail": "先分清是流量问题还是销售承接问题。"
+    },
+    {
+      "id": "m-intermediate-q08",
+      "domain": "b2b",
+      "domainName": "B2B获客",
+      "question": "ABM 适合什么情况？",
+      "answer": "目标客户数量有限、客单价高、决策链长时适合。",
+      "detail": "客户名单越明确，ABM 越有效。"
+    },
+    {
+      "id": "m-intermediate-q09",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "question": "社媒内容点赞多但没询盘，说明什么？",
+      "answer": "内容可能有趣但没打中购买场景，或 CTA 和主页承接不清楚。",
+      "detail": "要看保存、主页访问、私信和点击，不只看点赞。"
+    },
+    {
+      "id": "m-intermediate-q10",
+      "domain": "social",
+      "domainName": "社媒与品牌",
+      "question": "Hook 应该怎么写？",
+      "answer": "直接点出痛点、反差或结果，让目标用户觉得“这说的是我”。",
+      "detail": "前三秒决定用户是否继续看。"
+    },
+    {
+      "id": "m-intermediate-q11",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "question": "A/B 测试为什么不能太早下结论？",
+      "answer": "样本太小时差异可能只是随机波动。",
+      "detail": "要等足够样本和完整周期再判断。"
+    },
+    {
+      "id": "m-intermediate-q12",
+      "domain": "analytics",
+      "domainName": "数据分析",
+      "question": "北极星指标怎么选？",
+      "answer": "选最能代表用户获得核心价值、且能带动长期收入的指标。",
+      "detail": "不要选虚荣指标，如单纯粉丝数。"
+    },
+    {
+      "id": "m-intermediate-q13",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "question": "激活率低说明什么？",
+      "answer": "新用户没有快速体验到核心价值，可能卡在注册、理解或首次使用。",
+      "detail": "优化新手路径比继续拉新更优先。"
+    },
+    {
+      "id": "m-intermediate-q14",
+      "domain": "growth",
+      "domainName": "增长与产品",
+      "question": "转介绍为什么重要？",
+      "answer": "它能降低 CAC，并带来信任度更高的新客户。",
+      "detail": "满意客户是最便宜的增长渠道之一。"
+    },
+    {
+      "id": "m-intermediate-q15",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "question": "RFM 分层后怎么运营？",
+      "answer": "高价值客户重点维护，潜力客户促复购，沉睡客户召回，低价值客户低成本触达。",
+      "detail": "不同层级不要发同一套话术。"
+    },
+    {
+      "id": "m-intermediate-q16",
+      "domain": "crm",
+      "domainName": "CRM与留存",
+      "question": "邮件进垃圾箱常见原因是什么？",
+      "answer": "域名认证没配好、名单质量差、投诉率高、内容像垃圾邮件。",
+      "detail": "先查 SPF、DKIM、DMARC 和退订率。"
+    }
+  ],
+  "domains": [
+    {
+      "id": "ads",
+      "name": "投放广告"
+    },
+    {
+      "id": "seo",
+      "name": "SEO与内容"
+    },
+    {
+      "id": "ecommerce",
+      "name": "电商与DTC"
+    },
+    {
+      "id": "b2b",
+      "name": "B2B获客"
+    },
+    {
+      "id": "social",
+      "name": "社媒与品牌"
+    },
+    {
+      "id": "analytics",
+      "name": "数据分析"
+    },
+    {
+      "id": "growth",
+      "name": "增长与产品"
+    },
+    {
+      "id": "crm",
+      "name": "CRM与留存"
+    }
+  ]
 }
