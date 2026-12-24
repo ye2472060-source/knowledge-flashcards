@@ -105,10 +105,21 @@ function badgeText(item) {
 
 function fitFrontTerm() {
   const el = els.frontText;
-  el.style.fontSize = '';
-  if (el.classList.contains('question-text') || el.classList.contains('segmented')) return;
+  if (el.classList.contains('question-text') || el.classList.contains('segmented')) {
+    el.style.fontSize = '';
+    return;
+  }
 
-  const maxWidth = el.parentElement.clientWidth;
+  // Size by length first, so a single word fits even before measurement.
+  // Frequency (9 chars) at 18vw overflowed a phone card and split in two.
+  const len = el.textContent.trim().length;
+  const vw = len <= 4 ? 18 : len <= 6 ? 15 : len <= 9 ? 11.5 : len <= 12 ? 9.5 : len <= 16 ? 8 : len <= 22 ? 6.5 : 5.5;
+  el.style.fontSize = `clamp(26px, ${vw}vw, 124px)`;
+
+  const parentStyle = getComputedStyle(el.parentElement);
+  const maxWidth = el.parentElement.clientWidth
+    - parseFloat(parentStyle.paddingLeft)
+    - parseFloat(parentStyle.paddingRight);
   if (!maxWidth) return;
 
   if (el.textContent.includes(' / ') && el.scrollWidth > maxWidth) {
