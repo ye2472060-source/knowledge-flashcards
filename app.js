@@ -30,7 +30,7 @@ const els = {
 };
 
 const levelName = { beginner: '初级', intermediate: '中级', advanced: '高级' };
-const categoryName = { marketing: '营销', it: 'IT' };
+const categoryName = { marketing: '营销', business: '商贸增长', it: 'IT' };
 
 function packMeta() {
   return state.manifest.find((pack) => pack.category === state.category && pack.level === state.level);

@@ -1,0 +1,614 @@
+{
+  "id": "business-intermediate",
+  "category": "business",
+  "level": "intermediate",
+  "title": "商贸增长 · 中级",
+  "status": "ready",
+  "description": "贸易术语、平台运营、单位经济、指标拆解、独立站优化与社媒系统化。",
+  "domains": [
+    {
+      "id": "trade",
+      "name": "外贸"
+    },
+    {
+      "id": "crossborder",
+      "name": "跨境电商"
+    },
+    {
+      "id": "operations",
+      "name": "运营营销"
+    },
+    {
+      "id": "market",
+      "name": "市场"
+    },
+    {
+      "id": "business-analysis",
+      "name": "商业分析"
+    },
+    {
+      "id": "data-analysis",
+      "name": "数据分析"
+    },
+    {
+      "id": "independent-site",
+      "name": "独立站运营"
+    },
+    {
+      "id": "social-ops",
+      "name": "社媒运营"
+    }
+  ],
+  "cards": [
+    {
+      "id": "b-intermediate-incoterms",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "Incoterms",
+      "full": "International Commercial Terms",
+      "zh": "国际贸易术语",
+      "desc": "规定买卖双方交货、费用、风险和责任划分的国际规则。",
+      "example": "FOB、CIF、EXW、DDP 都属于 Incoterms。"
+    },
+    {
+      "id": "b-intermediate-hs-code",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "HS Code",
+      "full": "Harmonized System Code",
+      "zh": "海关编码",
+      "desc": "国际通用的商品分类编码，影响关税、监管和清关。",
+      "example": "报价前要确认产品 HS Code 和目的国税率。"
+    },
+    {
+      "id": "b-intermediate-b-l",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "B/L",
+      "full": "Bill of Lading",
+      "zh": "提单",
+      "desc": "承运人出具的货物收据、运输合同证明和物权凭证。",
+      "example": "没有正本提单或电放，客户可能提不了货。"
+    },
+    {
+      "id": "b-intermediate-l-c",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "L/C",
+      "full": "Letter of Credit",
+      "zh": "信用证",
+      "desc": "银行承诺在单据符合条件时向卖方付款的结算方式。",
+      "example": "L/C 安全但单据要求严格。"
+    },
+    {
+      "id": "b-intermediate-ddp",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "DDP",
+      "full": "Delivered Duty Paid",
+      "zh": "完税后交货",
+      "desc": "卖方负责把货送到指定地点，并承担进口清关和税费。",
+      "example": "DDP 对买方省心，但卖方风险和成本更高。"
+    },
+    {
+      "id": "b-intermediate-acos",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "ACOS",
+      "full": "Advertising Cost of Sales",
+      "zh": "广告销售成本比",
+      "desc": "广告支出占广告带来销售额的比例，亚马逊常用。",
+      "example": "ACOS = 广告支出 ÷ 广告销售额。"
+    },
+    {
+      "id": "b-intermediate-tacos",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "TACOS",
+      "full": "Total Advertising Cost of Sales",
+      "zh": "总广告销售成本比",
+      "desc": "广告支出占店铺总销售额的比例。",
+      "example": "TACOS 能看广告对整体销售的依赖。"
+    },
+    {
+      "id": "b-intermediate-landed-cost",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "Landed Cost",
+      "full": "Landed Cost",
+      "zh": "到岸总成本",
+      "desc": "产品成本加运费、关税、保险、清关等到仓前全部成本。",
+      "example": "定价不能只看工厂价，要看 Landed Cost。"
+    },
+    {
+      "id": "b-intermediate-inventory-turnover",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "Inventory Turnover",
+      "full": "Inventory Turnover",
+      "zh": "库存周转",
+      "desc": "库存卖出和补货的速度，反映资金占用效率。",
+      "example": "周转慢会压现金，还可能过期或贬值。"
+    },
+    {
+      "id": "b-intermediate-chargeback",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "Chargeback",
+      "full": "Chargeback",
+      "zh": "拒付",
+      "desc": "持卡人通过银行撤销付款，商家可能损失货款和费用。",
+      "example": "欺诈、未收到货、描述不符都可能引发拒付。"
+    },
+    {
+      "id": "b-intermediate-offer",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Offer",
+      "full": "Offer",
+      "zh": "报价方案 / 促销主张",
+      "desc": "你给用户的具体交易条件，如价格、赠品、保障、套餐。",
+      "example": "好 Offer 有时比好广告更重要。"
+    },
+    {
+      "id": "b-intermediate-creative-testing",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Creative Testing",
+      "full": "Creative Testing",
+      "zh": "素材测试",
+      "desc": "系统测试不同图片、视频、标题和角度，找出高转化素材。",
+      "example": "一次只改一个变量，才知道什么起作用。"
+    },
+    {
+      "id": "b-intermediate-media-plan",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Media Plan",
+      "full": "Media Plan",
+      "zh": "媒介计划",
+      "desc": "规划渠道、预算、时间、人群和目标的投放方案。",
+      "example": "先定目标和预算，再分配渠道。"
+    },
+    {
+      "id": "b-intermediate-lifecycle-marketing",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Lifecycle Marketing",
+      "full": "Lifecycle Marketing",
+      "zh": "生命周期营销",
+      "desc": "按新客、活跃、沉睡、流失等阶段做不同运营。",
+      "example": "不同阶段用户需要的消息完全不同。"
+    },
+    {
+      "id": "b-intermediate-growth-experiment",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Growth Experiment",
+      "full": "Growth Experiment",
+      "zh": "增长实验",
+      "desc": "用假设、测试和数据验证增长动作是否有效。",
+      "example": "实验要有假设、指标和停止条件。"
+    },
+    {
+      "id": "b-intermediate-market-share",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Market Share",
+      "full": "Market Share",
+      "zh": "市场份额",
+      "desc": "你的销售额或销量占整个市场的比例。",
+      "example": "份额上升不一定赚钱，还要看利润。"
+    },
+    {
+      "id": "b-intermediate-price-elasticity",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Price Elasticity",
+      "full": "Price Elasticity of Demand",
+      "zh": "价格弹性",
+      "desc": "价格变化引起需求量变化的敏感程度。",
+      "example": "弹性高时，涨价会明显掉量。"
+    },
+    {
+      "id": "b-intermediate-customer-journey",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Customer Journey",
+      "full": "Customer Journey",
+      "zh": "客户旅程",
+      "desc": "客户从发现、比较、购买到复购的完整路径。",
+      "example": "每个触点都要设计信息和承接。"
+    },
+    {
+      "id": "b-intermediate-jtbd",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "JTBD",
+      "full": "Jobs To Be Done",
+      "zh": "待完成任务",
+      "desc": "用户购买产品是为了完成某个任务或达成某种进步。",
+      "example": "买磨豆机是为了在家稳定喝到好咖啡。"
+    },
+    {
+      "id": "b-intermediate-competitive-moat",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Competitive Moat",
+      "full": "Competitive Moat",
+      "zh": "竞争护城河",
+      "desc": "让对手难以复制的优势，如品牌、渠道、数据、成本和网络效应。",
+      "example": "低价通常不是护城河。"
+    },
+    {
+      "id": "b-intermediate-unit-economics",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Unit Economics",
+      "full": "Unit Economics",
+      "zh": "单位经济模型",
+      "desc": "单个客户或单笔订单的收入、成本和利润结构。",
+      "example": "先算清一单赚不赚钱，再放大规模。"
+    },
+    {
+      "id": "b-intermediate-break-even-point",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Break-even Point",
+      "full": "Break-even Point",
+      "zh": "盈亏平衡点",
+      "desc": "收入刚好覆盖全部成本的销量或收入水平。",
+      "example": "低于盈亏平衡点，卖得越多亏得越多。"
+    },
+    {
+      "id": "b-intermediate-gross-margin",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Gross Margin",
+      "full": "Gross Margin",
+      "zh": "毛利率",
+      "desc": "收入扣除产品等直接成本后剩下的比例。",
+      "example": "毛利率决定你能承受多少广告和运营成本。"
+    },
+    {
+      "id": "b-intermediate-cash-flow",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Cash Flow",
+      "full": "Cash Flow",
+      "zh": "现金流",
+      "desc": "现金流入和流出的情况，决定企业能不能活下去。",
+      "example": "有利润但回款慢，也可能现金断裂。"
+    },
+    {
+      "id": "b-intermediate-working-capital",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Working Capital",
+      "full": "Working Capital",
+      "zh": "营运资金",
+      "desc": "日常经营占用的资金，如库存、应收账款减应付账款。",
+      "example": "库存压太多，现金就会被锁住。"
+    },
+    {
+      "id": "b-intermediate-retention-curve",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Retention Curve",
+      "full": "Retention Curve",
+      "zh": "留存曲线",
+      "desc": "观察用户随时间还剩多少比例活跃或复购。",
+      "example": "曲线最终走平，说明有核心用户留下来。"
+    },
+    {
+      "id": "b-intermediate-regression",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Regression",
+      "full": "Regression Analysis",
+      "zh": "回归分析",
+      "desc": "分析变量之间关系并预测结果的统计方法。",
+      "example": "用价格、广告、季节预测销量。"
+    },
+    {
+      "id": "b-intermediate-data-warehouse",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Data Warehouse",
+      "full": "Data Warehouse",
+      "zh": "数据仓库",
+      "desc": "汇集多来源数据用于分析的中心化存储系统。",
+      "example": "把订单、广告、网站数据放一起分析。"
+    },
+    {
+      "id": "b-intermediate-metric-tree",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Metric Tree",
+      "full": "Metric Tree",
+      "zh": "指标树",
+      "desc": "把大指标拆成可影响的小指标，方便定位问题。",
+      "example": "收入 = 流量 × 转化率 × 客单价。"
+    },
+    {
+      "id": "b-intermediate-sampling-bias",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Sampling Bias",
+      "full": "Sampling Bias",
+      "zh": "抽样偏差",
+      "desc": "样本不代表整体，导致结论偏离真实情况。",
+      "example": "只问老客户满意度，会高估整体满意度。"
+    },
+    {
+      "id": "b-intermediate-heatmap",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Heatmap",
+      "full": "Heatmap",
+      "zh": "热力图",
+      "desc": "用颜色显示用户点击、滚动和注意力集中区域。",
+      "example": "热力图能发现按钮没人点、内容没人看。"
+    },
+    {
+      "id": "b-intermediate-abandoned-checkout",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Abandoned Checkout",
+      "full": "Abandoned Checkout",
+      "zh": "弃结账",
+      "desc": "用户进入结账流程但没有完成付款。",
+      "example": "邮件和广告再营销常用来挽回弃结账。"
+    },
+    {
+      "id": "b-intermediate-page-speed",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Page Speed",
+      "full": "Page Speed",
+      "zh": "页面速度",
+      "desc": "页面加载和可交互的速度，影响转化和 SEO。",
+      "example": "慢一秒都可能损失订单。"
+    },
+    {
+      "id": "b-intermediate-aov-optimization",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "AOV Optimization",
+      "full": "Average Order Value Optimization",
+      "zh": "客单价优化",
+      "desc": "通过套餐、满减、加购和推荐提高每单金额。",
+      "example": "客单价提高能摊薄获客成本。"
+    },
+    {
+      "id": "b-intermediate-post-purchase",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Post-purchase",
+      "full": "Post-purchase Experience",
+      "zh": "购后体验",
+      "desc": "付款后物流、通知、开箱、售后和复购引导的体验。",
+      "example": "购后体验决定评价和复购。"
+    },
+    {
+      "id": "b-intermediate-content-pillar",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Content Pillar",
+      "full": "Content Pillar",
+      "zh": "内容支柱",
+      "desc": "长期围绕的几个核心内容主题。",
+      "example": "产品、教育、场景、信任可作为四根支柱。"
+    },
+    {
+      "id": "b-intermediate-community-management",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Community Management",
+      "full": "Community Management",
+      "zh": "社群运营",
+      "desc": "维护评论、私信、群组和用户关系。",
+      "example": "回复质量会影响信任和算法信号。"
+    },
+    {
+      "id": "b-intermediate-influencer-seeding",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Influencer Seeding",
+      "full": "Influencer Seeding",
+      "zh": "达人种草 / 寄样",
+      "desc": "给达人寄样品或合作内容，让产品被目标人群看见。",
+      "example": "寄样前要确认受众匹配和内容要求。"
+    },
+    {
+      "id": "b-intermediate-social-listening",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Social Listening",
+      "full": "Social Listening",
+      "zh": "社媒聆听",
+      "desc": "监测品牌、竞品和行业在社媒上的讨论。",
+      "example": "能发现用户痛点、舆情和内容机会。"
+    },
+    {
+      "id": "b-intermediate-save-rate",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Save Rate",
+      "full": "Save Rate",
+      "zh": "保存率",
+      "desc": "用户保存内容占触达的比例，反映内容收藏价值。",
+      "example": "教程、清单、选型类内容保存率通常更高。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b-intermediate-q01",
+      "domain": "trade",
+      "domainName": "外贸",
+      "question": "DDP 为什么对卖方风险更高？",
+      "answer": "卖方要负责运输、清关和税费，目的国规则变化都由卖方承担。",
+      "detail": "报价前要确认税费和清关能力。"
+    },
+    {
+      "id": "b-intermediate-q02",
+      "domain": "trade",
+      "domainName": "外贸",
+      "question": "HS Code 为什么影响利润？",
+      "answer": "它决定关税、监管要求和清关难度。",
+      "detail": "编码错可能补税、扣货或罚款。"
+    },
+    {
+      "id": "b-intermediate-q03",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "question": "ACOS 和 TACOS 有什么区别？",
+      "answer": "ACOS 看广告销售，TACOS 看店铺总销售。",
+      "detail": "TACOS 更能看广告依赖程度。"
+    },
+    {
+      "id": "b-intermediate-q04",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "question": "Landed Cost 怎么算？",
+      "answer": "产品、包装、运费、保险、关税、清关、仓储等全部加总。",
+      "detail": "定价前先算到岸总成本。"
+    },
+    {
+      "id": "b-intermediate-q05",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "question": "Offer 为什么比广告更基础？",
+      "answer": "广告负责把人带来，Offer 决定人愿不愿意买。",
+      "detail": "价格、赠品、保障和套餐都属于 Offer。"
+    },
+    {
+      "id": "b-intermediate-q06",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "question": "素材测试一次改多个变量有什么问题？",
+      "answer": "赢了也不知道是哪个变量起作用，无法复制。",
+      "detail": "测试要能归因。"
+    },
+    {
+      "id": "b-intermediate-q07",
+      "domain": "market",
+      "domainName": "市场",
+      "question": "价格弹性高意味着什么？",
+      "answer": "涨价会明显减少需求，降价可能明显增加销量。",
+      "detail": "定价前要测试弹性。"
+    },
+    {
+      "id": "b-intermediate-q08",
+      "domain": "market",
+      "domainName": "市场",
+      "question": "JTBD 如何帮助做产品？",
+      "answer": "它关注用户想完成的任务，而不是表面功能。",
+      "detail": "功能要服务于任务完成。"
+    },
+    {
+      "id": "b-intermediate-q09",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "question": "单位经济模型先算什么？",
+      "answer": "单笔收入、产品成本、运费、广告、平台费和退款。",
+      "detail": "一单不赚钱，放大只会放大亏损。"
+    },
+    {
+      "id": "b-intermediate-q10",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "question": "现金流和利润有什么区别？",
+      "answer": "利润是账面赚多少，现金流是钱实际进出。",
+      "detail": "回款慢时，有利润也会缺钱。"
+    },
+    {
+      "id": "b-intermediate-q11",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "question": "指标树有什么用？",
+      "answer": "把大指标拆小，定位问题出在流量、转化还是客单价。",
+      "detail": "先拆解，再行动。"
+    },
+    {
+      "id": "b-intermediate-q12",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "question": "抽样偏差如何避免？",
+      "answer": "让样本覆盖不同人群，不要只看方便拿到的数据。",
+      "detail": "样本偏了，结论就会偏。"
+    },
+    {
+      "id": "b-intermediate-q13",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "question": "热力图能发现什么？",
+      "answer": "用户点哪里、看到哪里、忽略什么。",
+      "detail": "没人点的按钮可能位置或文案有问题。"
+    },
+    {
+      "id": "b-intermediate-q14",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "question": "弃结账怎么挽回？",
+      "answer": "邮件、短信、广告再营销提醒，并解决运费和信任顾虑。",
+      "detail": "先找出为什么没付完。"
+    },
+    {
+      "id": "b-intermediate-q15",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "question": "内容支柱有什么用？",
+      "answer": "让账号长期有稳定主题，不乱发。",
+      "detail": "支柱决定用户为什么关注你。"
+    },
+    {
+      "id": "b-intermediate-q16",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "question": "社媒聆听能发现什么？",
+      "answer": "用户痛点、竞品弱点、舆情和内容机会。",
+      "detail": "评论区常常是最真实的市场调研。"
+    }
+  ]
+}

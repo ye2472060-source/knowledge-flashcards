@@ -1,0 +1,482 @@
+{
+  "id": "business-advanced",
+  "category": "business",
+  "level": "advanced",
+  "title": "商贸增长 · 高级",
+  "status": "ready",
+  "description": "合规供应链、渠道组合、品类战略、资本配置、因果推断与品牌社区。",
+  "domains": [
+    {
+      "id": "trade",
+      "name": "外贸"
+    },
+    {
+      "id": "crossborder",
+      "name": "跨境电商"
+    },
+    {
+      "id": "operations",
+      "name": "运营营销"
+    },
+    {
+      "id": "market",
+      "name": "市场"
+    },
+    {
+      "id": "business-analysis",
+      "name": "商业分析"
+    },
+    {
+      "id": "data-analysis",
+      "name": "数据分析"
+    },
+    {
+      "id": "independent-site",
+      "name": "独立站运营"
+    },
+    {
+      "id": "social-ops",
+      "name": "社媒运营"
+    }
+  ],
+  "cards": [
+    {
+      "id": "b-advanced-trade-compliance",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "Trade Compliance",
+      "full": "Trade Compliance",
+      "zh": "贸易合规",
+      "desc": "遵守出口管制、制裁、关税、产品安全等法规。",
+      "example": "违规可能导致扣货、罚款甚至禁售。"
+    },
+    {
+      "id": "b-advanced-supply-chain-resilience",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "Supply Chain Resilience",
+      "full": "Supply Chain Resilience",
+      "zh": "供应链韧性",
+      "desc": "供应链在 disruption 下仍能恢复和持续交付的能力。",
+      "example": "多供应商、多路线、备选仓都是韧性。"
+    },
+    {
+      "id": "b-advanced-hedging",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "Hedging",
+      "full": "Hedging",
+      "zh": "对冲",
+      "desc": "用金融或合同工具降低汇率、原材料价格波动风险。",
+      "example": "大额订单可锁汇，避免利润被汇率吃掉。"
+    },
+    {
+      "id": "b-advanced-marketplace-dependency",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "Marketplace Dependency",
+      "full": "Marketplace Dependency",
+      "zh": "平台依赖",
+      "desc": "收入过度依赖单一平台，受规则、流量和费用变化影响。",
+      "example": "独立站和多渠道能降低平台依赖。"
+    },
+    {
+      "id": "b-advanced-vat",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "VAT",
+      "full": "Value Added Tax",
+      "zh": "增值税",
+      "desc": "许多国家对商品销售征收的税，跨境卖家可能需要注册申报。",
+      "example": "卖到欧洲要关注 VAT 和 IOSS。"
+    },
+    {
+      "id": "b-advanced-inventory-risk",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "Inventory Risk",
+      "full": "Inventory Risk",
+      "zh": "库存风险",
+      "desc": "备货过多、过少、过期、贬值或滞销带来的风险。",
+      "example": "跨境备货要平衡断货和压仓。"
+    },
+    {
+      "id": "b-advanced-channel-mix",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Channel Mix",
+      "full": "Channel Mix",
+      "zh": "渠道组合",
+      "desc": "不同获客渠道的预算和贡献比例。",
+      "example": "不能只依赖一个渠道，要看边际效率。"
+    },
+    {
+      "id": "b-advanced-budget-allocation",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Budget Allocation",
+      "full": "Budget Allocation",
+      "zh": "预算分配",
+      "desc": "把有限预算分给不同渠道、活动和人群。",
+      "example": "预算应流向边际回报最高处。"
+    },
+    {
+      "id": "b-advanced-experiment-roadmap",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Experiment Roadmap",
+      "full": "Experiment Roadmap",
+      "zh": "实验路线图",
+      "desc": "按影响、信心和成本排序的一系列增长实验计划。",
+      "example": "先做高影响低成本实验。"
+    },
+    {
+      "id": "b-advanced-category-creation",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Category Creation",
+      "full": "Category Creation",
+      "zh": "品类创造",
+      "desc": "教育市场形成一个新品类，并成为该品类代表。",
+      "example": "新品类机会大，但教育成本也高。"
+    },
+    {
+      "id": "b-advanced-diffusion-of-innovation",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Diffusion of Innovation",
+      "full": "Diffusion of Innovation",
+      "zh": "创新扩散",
+      "desc": "新产品从早期采用者扩散到大众的过程。",
+      "example": "不同阶段用户动机完全不同。"
+    },
+    {
+      "id": "b-advanced-blue-ocean",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Blue Ocean",
+      "full": "Blue Ocean Strategy",
+      "zh": "蓝海战略",
+      "desc": "避开红海竞争，开创无人竞争或低竞争市场空间。",
+      "example": "蓝海不是没对手，而是价值曲线不同。"
+    },
+    {
+      "id": "b-advanced-scenario-planning",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Scenario Planning",
+      "full": "Scenario Planning",
+      "zh": "情景规划",
+      "desc": "为未来多种可能制定预案，而不是只预测一种结果。",
+      "example": "汇率、关税、需求变化都要有预案。"
+    },
+    {
+      "id": "b-advanced-sensitivity-analysis",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Sensitivity Analysis",
+      "full": "Sensitivity Analysis",
+      "zh": "敏感性分析",
+      "desc": "看关键变量变化时，结果会受多大影响。",
+      "example": "广告成本涨 20%，利润还剩多少。"
+    },
+    {
+      "id": "b-advanced-capital-allocation",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Capital Allocation",
+      "full": "Capital Allocation",
+      "zh": "资本配置",
+      "desc": "决定钱投到库存、广告、产品、团队还是现金储备。",
+      "example": "资本配置决定增长质量。"
+    },
+    {
+      "id": "b-advanced-opportunity-cost",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Opportunity Cost",
+      "full": "Opportunity Cost",
+      "zh": "机会成本",
+      "desc": "选择一个方案时放弃的其他最好收益。",
+      "example": "钱压在库存里，就不能投广告或开发新品。"
+    },
+    {
+      "id": "b-advanced-economies-of-scale",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Economies of Scale",
+      "full": "Economies of Scale",
+      "zh": "规模经济",
+      "desc": "产量增加后，单位成本下降。",
+      "example": "采购量大时，包装和物流单价可能更低。"
+    },
+    {
+      "id": "b-advanced-causal-inference",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Causal Inference",
+      "full": "Causal Inference",
+      "zh": "因果推断",
+      "desc": "判断一个动作是否真正导致结果变化，而不是相关。",
+      "example": "广告增量、价格实验都需要因果推断。"
+    },
+    {
+      "id": "b-advanced-predictive-analytics",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Predictive Analytics",
+      "full": "Predictive Analytics",
+      "zh": "预测分析",
+      "desc": "用历史数据和模型预测未来需求、流失或销量。",
+      "example": "预测备货和复购概率。"
+    },
+    {
+      "id": "b-advanced-data-governance",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Data Governance",
+      "full": "Data Governance",
+      "zh": "数据治理",
+      "desc": "管理数据质量、口径、权限、安全和责任。",
+      "example": "口径不统一，报表就会互相打架。"
+    },
+    {
+      "id": "b-advanced-headless-commerce",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Headless Commerce",
+      "full": "Headless Commerce",
+      "zh": "无头电商",
+      "desc": "前端展示和后端电商系统分离，灵活定制体验。",
+      "example": "适合复杂品牌站，但开发维护成本更高。"
+    },
+    {
+      "id": "b-advanced-personalization",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Personalization",
+      "full": "Personalization",
+      "zh": "个性化",
+      "desc": "根据用户来源、行为和偏好展示不同内容或推荐。",
+      "example": "新客和老客看到的首页可以不同。"
+    },
+    {
+      "id": "b-advanced-international-seo",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "International SEO",
+      "full": "International SEO",
+      "zh": "国际 SEO",
+      "desc": "针对不同国家和语言优化搜索可见性，如 hreflang。",
+      "example": "多语言站要避免版本互相抢排名。"
+    },
+    {
+      "id": "b-advanced-creator-economy",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Creator Economy",
+      "full": "Creator Economy",
+      "zh": "创作者经济",
+      "desc": "创作者通过内容、带货、订阅和品牌合作变现的生态。",
+      "example": "品牌要把创作者当渠道和内容伙伴。"
+    },
+    {
+      "id": "b-advanced-community-led-growth",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Community-led Growth",
+      "full": "Community-led Growth",
+      "zh": "社区驱动增长",
+      "desc": "靠社区互动、口碑和用户共创推动增长。",
+      "example": "社区强时，获客成本会下降。"
+    },
+    {
+      "id": "b-advanced-social-commerce",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Social Commerce",
+      "full": "Social Commerce",
+      "zh": "社交电商",
+      "desc": "在社媒平台内完成发现、种草、咨询和购买。",
+      "example": "TikTok Shop、IG Shopping 都是社交电商。"
+    },
+    {
+      "id": "b-advanced-brand-safety",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Brand Safety",
+      "full": "Brand Safety",
+      "zh": "品牌安全",
+      "desc": "避免品牌出现在不合适内容或舆情环境中。",
+      "example": "达人合作前要查历史言论和受众。"
+    },
+    {
+      "id": "b-advanced-crisis-communication",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Crisis Communication",
+      "full": "Crisis Communication",
+      "zh": "危机公关",
+      "desc": "负面事件发生时快速、透明、负责地沟通。",
+      "example": "先承认问题、给方案，再谈解释。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b-advanced-q01",
+      "domain": "trade",
+      "domainName": "外贸",
+      "question": "贸易合规为什么越来越重要？",
+      "answer": "关税、制裁、产品安全和数据规则变化快，违规成本高。",
+      "detail": "合规是长期经营的底线。"
+    },
+    {
+      "id": "b-advanced-q02",
+      "domain": "trade",
+      "domainName": "外贸",
+      "question": "供应链韧性怎么建设？",
+      "answer": "多供应商、多路线、安全库存、备选仓和信息透明。",
+      "detail": "不要把命押在单一供应商。"
+    },
+    {
+      "id": "b-advanced-q03",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "question": "平台依赖有什么风险？",
+      "answer": "规则、费用、流量和账号状态都由平台控制。",
+      "detail": "独立站和私域是保险。"
+    },
+    {
+      "id": "b-advanced-q04",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "question": "库存风险怎么控制？",
+      "answer": "用销量预测、周转目标、安全库存和清仓机制控制。",
+      "detail": "备货是现金管理，不只是采购。"
+    },
+    {
+      "id": "b-advanced-q05",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "question": "渠道组合为什么不能只投最便宜的？",
+      "answer": "最便宜渠道会饱和，边际成本会上升，还可能质量差。",
+      "detail": "看边际回报和客户质量。"
+    },
+    {
+      "id": "b-advanced-q06",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "question": "预算分配的核心原则是什么？",
+      "answer": "把钱投到边际回报最高、且能承接的地方。",
+      "detail": "平均分配通常不是最优。"
+    },
+    {
+      "id": "b-advanced-q07",
+      "domain": "market",
+      "domainName": "市场",
+      "question": "品类创造难在哪里？",
+      "answer": "要教育用户理解新问题、新方案和新购买习惯。",
+      "detail": "先有认知，才有需求。"
+    },
+    {
+      "id": "b-advanced-q08",
+      "domain": "market",
+      "domainName": "市场",
+      "question": "蓝海战略不是什么？",
+      "answer": "不是找没人做的冷门，而是重构价值曲线。",
+      "detail": "低价竞争通常不是蓝海。"
+    },
+    {
+      "id": "b-advanced-q09",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "question": "敏感性分析有什么用？",
+      "answer": "提前知道哪个变量最影响利润，优先管理它。",
+      "detail": "广告、汇率、运费常是敏感变量。"
+    },
+    {
+      "id": "b-advanced-q10",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "question": "机会成本如何影响决策？",
+      "answer": "每个选择都放弃了其他收益，要比较最好替代方案。",
+      "detail": "钱和时间都要算机会成本。"
+    },
+    {
+      "id": "b-advanced-q11",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "question": "因果推断为什么重要？",
+      "answer": "它能判断动作是否真有效，避免把相关当因果。",
+      "detail": "增长决策需要因果证据。"
+    },
+    {
+      "id": "b-advanced-q12",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "question": "数据治理解决什么问题？",
+      "answer": "统一口径、质量、权限和责任，让数据可信可用。",
+      "detail": "没有治理，报表越多越乱。"
+    },
+    {
+      "id": "b-advanced-q13",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "question": "Headless 电商适合谁？",
+      "answer": "适合需要高度定制体验、多渠道内容和技术团队的品牌。",
+      "detail": "小团队先别过度工程化。"
+    },
+    {
+      "id": "b-advanced-q14",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "question": "个性化有什么风险？",
+      "answer": "数据不准会推荐错，过度追踪会引发隐私问题。",
+      "detail": "个性化要透明且有价值。"
+    },
+    {
+      "id": "b-advanced-q15",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "question": "社区驱动增长靠什么？",
+      "answer": "靠用户互动、共创、口碑和身份认同。",
+      "detail": "社区不是粉丝群，而是关系资产。"
+    },
+    {
+      "id": "b-advanced-q16",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "question": "危机公关第一步是什么？",
+      "answer": "快速确认事实、承认问题、给出处理方案和时间表。",
+      "detail": "沉默和甩锅通常会放大危机。"
+    }
+  ]
+}

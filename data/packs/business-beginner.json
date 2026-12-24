@@ -1,0 +1,614 @@
+{
+  "id": "business-beginner",
+  "category": "business",
+  "level": "beginner",
+  "title": "商贸增长 · 初级",
+  "status": "ready",
+  "description": "外贸、跨境电商、运营营销、市场、商业分析、数据分析、独立站与社媒运营入门。",
+  "domains": [
+    {
+      "id": "trade",
+      "name": "外贸"
+    },
+    {
+      "id": "crossborder",
+      "name": "跨境电商"
+    },
+    {
+      "id": "operations",
+      "name": "运营营销"
+    },
+    {
+      "id": "market",
+      "name": "市场"
+    },
+    {
+      "id": "business-analysis",
+      "name": "商业分析"
+    },
+    {
+      "id": "data-analysis",
+      "name": "数据分析"
+    },
+    {
+      "id": "independent-site",
+      "name": "独立站运营"
+    },
+    {
+      "id": "social-ops",
+      "name": "社媒运营"
+    }
+  ],
+  "cards": [
+    {
+      "id": "b-beginner-moq",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "MOQ",
+      "full": "Minimum Order Quantity",
+      "zh": "最小起订量",
+      "desc": "供应商愿意接单的最低数量，常受生产、印刷和包装成本影响。",
+      "example": "定制包装 MOQ 可能是 500 个。"
+    },
+    {
+      "id": "b-beginner-fob",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "FOB",
+      "full": "Free On Board",
+      "zh": "船上交货",
+      "desc": "卖方把货交到指定港口船上，之后运费和风险通常由买方承担。",
+      "example": "FOB Shenzhen 表示在深圳港交货。"
+    },
+    {
+      "id": "b-beginner-cif",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "CIF",
+      "full": "Cost, Insurance and Freight",
+      "zh": "成本加保险费加运费",
+      "desc": "卖方承担到目的港的货价、保险和海运费。",
+      "example": "CIF Los Angeles 包含到洛杉矶港的运费保险。"
+    },
+    {
+      "id": "b-beginner-exw",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "EXW",
+      "full": "Ex Works",
+      "zh": "工厂交货",
+      "desc": "买方到卖方工厂或仓库提货，并承担后续运输和风险。",
+      "example": "EXW 价格通常最低，但买方要安排物流。"
+    },
+    {
+      "id": "b-beginner-lead-time",
+      "category": "business",
+      "domain": "trade",
+      "domainName": "外贸",
+      "term": "Lead Time",
+      "full": "Lead Time",
+      "zh": "交期 / 前置时间",
+      "desc": "从下单到货物完成或交付所需的时间。",
+      "example": "报价时要说清生产交期和运输时间。"
+    },
+    {
+      "id": "b-beginner-listing",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "Listing",
+      "full": "Product Listing",
+      "zh": "商品页面",
+      "desc": "电商平台上展示商品标题、图片、价格、卖点和评价的页面。",
+      "example": "Listing 优化会影响点击率和转化率。"
+    },
+    {
+      "id": "b-beginner-fba",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "FBA",
+      "full": "Fulfillment by Amazon",
+      "zh": "亚马逊物流",
+      "desc": "卖家把货发到亚马逊仓库，由亚马逊负责仓储、配送和部分售后。",
+      "example": "FBA 配送快，但仓储和配送费要算清。"
+    },
+    {
+      "id": "b-beginner-fbm",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "FBM",
+      "full": "Fulfillment by Merchant",
+      "zh": "卖家自发货",
+      "desc": "卖家自己负责仓储、打包和配送。",
+      "example": "FBM 灵活，但时效和售后压力更大。"
+    },
+    {
+      "id": "b-beginner-buy-box",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "Buy Box",
+      "full": "Buy Box",
+      "zh": "黄金购物车",
+      "desc": "亚马逊商品页上最显眼的购买位置，获得它更容易成交。",
+      "example": "价格、库存、配送和卖家表现都会影响 Buy Box。"
+    },
+    {
+      "id": "b-beginner-asin",
+      "category": "business",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "term": "ASIN",
+      "full": "Amazon Standard Identification Number",
+      "zh": "亚马逊标准识别号",
+      "desc": "亚马逊给每个商品分配的唯一编号。",
+      "example": "同一产品不同变体通常有不同 ASIN。"
+    },
+    {
+      "id": "b-beginner-campaign",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Campaign",
+      "full": "Marketing Campaign",
+      "zh": "营销活动",
+      "desc": "围绕一个目标，在一段时间内组合渠道、素材和预算的推广行动。",
+      "example": "新品上市 Campaign 包含社媒、广告和邮件。"
+    },
+    {
+      "id": "b-beginner-funnel",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Funnel",
+      "full": "Marketing Funnel",
+      "zh": "营销漏斗",
+      "desc": "用户从认知、兴趣、考虑到购买的层层转化路径。",
+      "example": "看漏斗能知道用户在哪一步流失最多。"
+    },
+    {
+      "id": "b-beginner-landing-page",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Landing Page",
+      "full": "Landing Page",
+      "zh": "落地页",
+      "desc": "用户点击广告或链接后到达的专门页面，目标通常是转化。",
+      "example": "广告承诺和落地页内容必须一致。"
+    },
+    {
+      "id": "b-beginner-conversion",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Conversion",
+      "full": "Conversion",
+      "zh": "转化",
+      "desc": "用户完成你希望的动作，如购买、询盘、注册、下载。",
+      "example": "不同业务的转化定义不同，要先统一口径。"
+    },
+    {
+      "id": "b-beginner-retention",
+      "category": "business",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "term": "Retention",
+      "full": "Retention",
+      "zh": "留存",
+      "desc": "用户在一段时间后仍然回来购买或使用。",
+      "example": "留存好，获客投入更容易回本。"
+    },
+    {
+      "id": "b-beginner-market-size",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Market Size",
+      "full": "Market Size",
+      "zh": "市场规模",
+      "desc": "某个市场在一定时间内潜在的收入或需求总量。",
+      "example": "先估市场规模，再判断值不值得进入。"
+    },
+    {
+      "id": "b-beginner-competitor-analysis",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Competitor Analysis",
+      "full": "Competitor Analysis",
+      "zh": "竞品分析",
+      "desc": "研究对手产品、价格、渠道、内容和优劣势。",
+      "example": "竞品分析不是抄对手，而是找差异化机会。"
+    },
+    {
+      "id": "b-beginner-consumer-insight",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Consumer Insight",
+      "full": "Consumer Insight",
+      "zh": "消费者洞察",
+      "desc": "对用户真实需求、动机和行为的深层理解。",
+      "example": "用户买的不是包装，而是开箱时显得专业。"
+    },
+    {
+      "id": "b-beginner-trend",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Trend",
+      "full": "Market Trend",
+      "zh": "市场趋势",
+      "desc": "需求、审美、技术或渠道正在变化的方向。",
+      "example": "趋势要验证，不能只看热闹。"
+    },
+    {
+      "id": "b-beginner-segmentation",
+      "category": "business",
+      "domain": "market",
+      "domainName": "市场",
+      "term": "Segmentation",
+      "full": "Market Segmentation",
+      "zh": "市场细分",
+      "desc": "按行业、规模、地区、需求等把市场拆成不同人群。",
+      "example": "不同细分市场的价格敏感度完全不同。"
+    },
+    {
+      "id": "b-beginner-business-model",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Business Model",
+      "full": "Business Model",
+      "zh": "商业模式",
+      "desc": "企业如何创造价值、交付价值并赚钱的整体方式。",
+      "example": "卖产品、收订阅、抽佣金都是不同商业模式。"
+    },
+    {
+      "id": "b-beginner-value-proposition",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Value Proposition",
+      "full": "Value Proposition",
+      "zh": "价值主张",
+      "desc": "你为目标客户解决什么问题、带来什么独特好处。",
+      "example": "一句话说清为什么客户应该选你。"
+    },
+    {
+      "id": "b-beginner-swot",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "SWOT",
+      "full": "Strengths, Weaknesses, Opportunities, Threats",
+      "zh": "优势、劣势、机会、威胁",
+      "desc": "分析自身条件和外部环境的经典框架。",
+      "example": "SWOT 要落到行动，不能只列四格。"
+    },
+    {
+      "id": "b-beginner-pest",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "PEST",
+      "full": "Political, Economic, Social, Technological",
+      "zh": "政治、经济、社会、技术分析",
+      "desc": "分析宏观环境对业务的影响。",
+      "example": "关税、汇率、消费习惯和 AI 技术都属于 PEST。"
+    },
+    {
+      "id": "b-beginner-porter-five-forces",
+      "category": "business",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "term": "Porter Five Forces",
+      "full": "Porter's Five Forces",
+      "zh": "波特五力模型",
+      "desc": "分析行业竞争强度：现有竞争、新进入者、替代品、供应商和买方议价力。",
+      "example": "五力越强，行业利润越容易被挤压。"
+    },
+    {
+      "id": "b-beginner-kpi",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "KPI",
+      "full": "Key Performance Indicator",
+      "zh": "关键绩效指标",
+      "desc": "衡量目标完成情况的核心指标。",
+      "example": "KPI 要少而关键，不能什么都重要。"
+    },
+    {
+      "id": "b-beginner-dashboard",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Dashboard",
+      "full": "Dashboard",
+      "zh": "数据看板",
+      "desc": "把关键指标集中展示，方便快速看状态和异常。",
+      "example": "看板要能一眼看出哪里出问题。"
+    },
+    {
+      "id": "b-beginner-metric-dimension",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Metric / Dimension",
+      "full": "Metric / Dimension",
+      "zh": "指标 / 维度",
+      "desc": "指标是可计算的数字，维度是拆分数字的角度。",
+      "example": "销售额是指标，国家和渠道是维度。"
+    },
+    {
+      "id": "b-beginner-correlation",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Correlation",
+      "full": "Correlation",
+      "zh": "相关性",
+      "desc": "两个变量一起变化的程度，但不等于因果关系。",
+      "example": "冰淇淋销量和溺水都随夏天上升，不代表因果。"
+    },
+    {
+      "id": "b-beginner-data-cleaning",
+      "category": "business",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "term": "Data Cleaning",
+      "full": "Data Cleaning",
+      "zh": "数据清洗",
+      "desc": "处理缺失、重复、错误格式和异常值，让数据可分析。",
+      "example": "脏数据分析出的结论通常不可靠。"
+    },
+    {
+      "id": "b-beginner-product-page",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Product Page",
+      "full": "Product Page",
+      "zh": "产品页",
+      "desc": "独立站展示产品卖点、规格、价格、评价和购买入口的页面。",
+      "example": "产品页要回答为什么买、适不适合、如何下单。"
+    },
+    {
+      "id": "b-beginner-checkout",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Checkout",
+      "full": "Checkout",
+      "zh": "结账流程",
+      "desc": "用户填写地址、选择配送和完成付款的流程。",
+      "example": "结账步骤越复杂，弃购率通常越高。"
+    },
+    {
+      "id": "b-beginner-payment-gateway",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Payment Gateway",
+      "full": "Payment Gateway",
+      "zh": "支付网关",
+      "desc": "处理在线付款的服务，如 Stripe、PayPal。",
+      "example": "支付成功率直接影响独立站收入。"
+    },
+    {
+      "id": "b-beginner-trust-signals",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Trust Signals",
+      "full": "Trust Signals",
+      "zh": "信任信号",
+      "desc": "评价、保障、联系方式、退换政策等降低用户顾虑的信息。",
+      "example": "新品牌独立站尤其需要信任信号。"
+    },
+    {
+      "id": "b-beginner-homepage",
+      "category": "business",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "term": "Homepage",
+      "full": "Homepage",
+      "zh": "首页",
+      "desc": "网站入口页，负责说明品牌、主推产品和引导下一步。",
+      "example": "首页不是堆信息，而是帮用户快速找到方向。"
+    },
+    {
+      "id": "b-beginner-content-calendar",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Content Calendar",
+      "full": "Content Calendar",
+      "zh": "内容日历",
+      "desc": "提前规划发布时间、主题、形式和负责人。",
+      "example": "有日历才不会临时想发什么。"
+    },
+    {
+      "id": "b-beginner-reach",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Reach",
+      "full": "Reach",
+      "zh": "触达人数",
+      "desc": "内容被多少个独立用户看到。",
+      "example": "Reach 和 Views 不同，Views 可重复计算。"
+    },
+    {
+      "id": "b-beginner-engagement",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Engagement",
+      "full": "Engagement",
+      "zh": "互动",
+      "desc": "点赞、评论、分享、保存、私信等用户行为。",
+      "example": "保存和分享通常比点赞更有价值。"
+    },
+    {
+      "id": "b-beginner-hashtag",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Hashtag",
+      "full": "Hashtag",
+      "zh": "话题标签",
+      "desc": "用 # 标记主题，帮助平台理解内容并让用户发现。",
+      "example": "标签要相关，不要堆无关热词。"
+    },
+    {
+      "id": "b-beginner-algorithm",
+      "category": "business",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "term": "Algorithm",
+      "full": "Recommendation Algorithm",
+      "zh": "推荐算法",
+      "desc": "平台决定内容推给谁、推多少的规则系统。",
+      "example": "完播、保存、分享、评论都会影响分发。"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b-beginner-q01",
+      "domain": "trade",
+      "domainName": "外贸",
+      "question": "FOB、CIF、EXW 怎么区分？",
+      "answer": "EXW 工厂交货，FOB 船上交货，CIF 卖方承担到目的港运费保险。",
+      "detail": "关键看交货点、费用和风险转移。"
+    },
+    {
+      "id": "b-beginner-q02",
+      "domain": "trade",
+      "domainName": "外贸",
+      "question": "报价为什么不能只报产品价？",
+      "answer": "还要考虑包装、运费、关税、汇率、付款方式和交期。",
+      "detail": "客户比较的是总成本和确定性。"
+    },
+    {
+      "id": "b-beginner-q03",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "question": "FBA 和 FBM 怎么选？",
+      "answer": "FBA 时效和转化好但费用高；FBM 灵活但配送售后压力大。",
+      "detail": "看毛利、体积、周转和售后能力。"
+    },
+    {
+      "id": "b-beginner-q04",
+      "domain": "crossborder",
+      "domainName": "跨境电商",
+      "question": "Listing 优化先改什么？",
+      "answer": "先改主图、标题、价格和评价承接，再改详情内容。",
+      "detail": "先解决点击和信任，再解决说服。"
+    },
+    {
+      "id": "b-beginner-q05",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "question": "漏斗分析有什么用？",
+      "answer": "能定位用户在哪一步流失最多，优先修最大堵点。",
+      "detail": "不要平均用力，先修漏斗最漏处。"
+    },
+    {
+      "id": "b-beginner-q06",
+      "domain": "operations",
+      "domainName": "运营营销",
+      "question": "落地页为什么要和广告一致？",
+      "answer": "用户点进来发现承诺不一致会立刻离开。",
+      "detail": "广告说什么，页面就先证明什么。"
+    },
+    {
+      "id": "b-beginner-q07",
+      "domain": "market",
+      "domainName": "市场",
+      "question": "竞品分析应该看什么？",
+      "answer": "看定位、产品、价格、渠道、内容、评价和弱点。",
+      "detail": "重点是找可乘之机。"
+    },
+    {
+      "id": "b-beginner-q08",
+      "domain": "market",
+      "domainName": "市场",
+      "question": "市场大就值得做吗？",
+      "answer": "不一定，还要看竞争、毛利、获客成本和自身优势。",
+      "detail": "大市场也可能是红海。"
+    },
+    {
+      "id": "b-beginner-q09",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "question": "价值主张一句话怎么说？",
+      "answer": "为谁、解决什么问题、带来什么结果、为什么不同。",
+      "detail": "说不清价值主张，营销就会散。"
+    },
+    {
+      "id": "b-beginner-q10",
+      "domain": "business-analysis",
+      "domainName": "商业分析",
+      "question": "SWOT 做完下一步是什么？",
+      "answer": "把优势变打法，把劣势变补强计划，把机会变行动。",
+      "detail": "框架不行动等于没做。"
+    },
+    {
+      "id": "b-beginner-q11",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "question": "KPI 为什么不能太多？",
+      "answer": "太多就没重点，团队不知道先优化什么。",
+      "detail": "核心指标少，诊断指标可以多。"
+    },
+    {
+      "id": "b-beginner-q12",
+      "domain": "data-analysis",
+      "domainName": "数据分析",
+      "question": "相关不等于因果是什么意思？",
+      "answer": "两个变量一起变，不代表一个导致另一个。",
+      "detail": "做决策前要排除混杂因素。"
+    },
+    {
+      "id": "b-beginner-q13",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "question": "独立站没订单先查什么？",
+      "answer": "先查流量是否精准，再查产品页、价格、信任和结账。",
+      "detail": "没流量和有流量不转化是两类问题。"
+    },
+    {
+      "id": "b-beginner-q14",
+      "domain": "independent-site",
+      "domainName": "独立站运营",
+      "question": "信任信号为什么重要？",
+      "answer": "新品牌用户怕被骗，信任信号能降低下单顾虑。",
+      "detail": "评价、退换、联系方式都要可见。"
+    },
+    {
+      "id": "b-beginner-q15",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "question": "社媒没流量先改什么？",
+      "answer": "先改选题和 Hook，再看封面、发布时间和互动承接。",
+      "detail": "内容没被点开，后面都无从谈起。"
+    },
+    {
+      "id": "b-beginner-q16",
+      "domain": "social-ops",
+      "domainName": "社媒运营",
+      "question": "Reach 和 Views 有什么区别？",
+      "answer": "Reach 是独立人数，Views 是总观看次数，可重复。",
+      "detail": "判断覆盖看 Reach，判断消费看 Views。"
+    }
+  ]
+}

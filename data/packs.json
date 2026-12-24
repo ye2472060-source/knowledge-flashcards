@@ -135,6 +135,141 @@
     ]
   },
   {
+    "id": "business-beginner",
+    "category": "business",
+    "level": "beginner",
+    "title": "商贸增长 · 初级",
+    "status": "ready",
+    "description": "外贸、跨境电商、运营营销、市场、商业分析、数据分析、独立站与社媒运营入门。",
+    "file": "data/packs/business-beginner.json",
+    "cardCount": 40,
+    "questionCount": 16,
+    "domains": [
+      {
+        "id": "trade",
+        "name": "外贸"
+      },
+      {
+        "id": "crossborder",
+        "name": "跨境电商"
+      },
+      {
+        "id": "operations",
+        "name": "运营营销"
+      },
+      {
+        "id": "market",
+        "name": "市场"
+      },
+      {
+        "id": "business-analysis",
+        "name": "商业分析"
+      },
+      {
+        "id": "data-analysis",
+        "name": "数据分析"
+      },
+      {
+        "id": "independent-site",
+        "name": "独立站运营"
+      },
+      {
+        "id": "social-ops",
+        "name": "社媒运营"
+      }
+    ]
+  },
+  {
+    "id": "business-intermediate",
+    "category": "business",
+    "level": "intermediate",
+    "title": "商贸增长 · 中级",
+    "status": "ready",
+    "description": "贸易术语、平台运营、单位经济、指标拆解、独立站优化与社媒系统化。",
+    "file": "data/packs/business-intermediate.json",
+    "cardCount": 40,
+    "questionCount": 16,
+    "domains": [
+      {
+        "id": "trade",
+        "name": "外贸"
+      },
+      {
+        "id": "crossborder",
+        "name": "跨境电商"
+      },
+      {
+        "id": "operations",
+        "name": "运营营销"
+      },
+      {
+        "id": "market",
+        "name": "市场"
+      },
+      {
+        "id": "business-analysis",
+        "name": "商业分析"
+      },
+      {
+        "id": "data-analysis",
+        "name": "数据分析"
+      },
+      {
+        "id": "independent-site",
+        "name": "独立站运营"
+      },
+      {
+        "id": "social-ops",
+        "name": "社媒运营"
+      }
+    ]
+  },
+  {
+    "id": "business-advanced",
+    "category": "business",
+    "level": "advanced",
+    "title": "商贸增长 · 高级",
+    "status": "ready",
+    "description": "合规供应链、渠道组合、品类战略、资本配置、因果推断与品牌社区。",
+    "file": "data/packs/business-advanced.json",
+    "cardCount": 28,
+    "questionCount": 16,
+    "domains": [
+      {
+        "id": "trade",
+        "name": "外贸"
+      },
+      {
+        "id": "crossborder",
+        "name": "跨境电商"
+      },
+      {
+        "id": "operations",
+        "name": "运营营销"
+      },
+      {
+        "id": "market",
+        "name": "市场"
+      },
+      {
+        "id": "business-analysis",
+        "name": "商业分析"
+      },
+      {
+        "id": "data-analysis",
+        "name": "数据分析"
+      },
+      {
+        "id": "independent-site",
+        "name": "独立站运营"
+      },
+      {
+        "id": "social-ops",
+        "name": "社媒运营"
+      }
+    ]
+  },
+  {
     "id": "it-beginner",
     "category": "it",
     "level": "beginner",
