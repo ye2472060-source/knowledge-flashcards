@@ -103,6 +103,35 @@ function badgeText(item) {
   return item ? `${base} · ${item.domainName || ''} · ${item.kind === 'question' ? '问答' : '词卡'}` : base;
 }
 
+function fitFrontTerm() {
+  const el = els.frontText;
+  el.style.fontSize = '';
+  if (el.classList.contains('question-text') || el.classList.contains('segmented')) return;
+
+  const maxWidth = el.parentElement.clientWidth;
+  if (!maxWidth) return;
+
+  if (el.textContent.includes(' / ') && el.scrollWidth > maxWidth) {
+    const escapeHtml = (text) => text
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;');
+    el.classList.add('segmented');
+    el.innerHTML = el.textContent
+      .split(' / ')
+      .map((part) => escapeHtml(part))
+      .join('<br />/ ');
+    return;
+  }
+
+  let size = parseFloat(getComputedStyle(el).fontSize);
+  const minSize = 18;
+  while (el.scrollWidth > maxWidth && size > minSize) {
+    size = Math.max(minSize, size - 2);
+    el.style.fontSize = `${size}px`;
+  }
+}
+
 function render() {
   const meta = packMeta();
   const item = current();
@@ -127,6 +156,7 @@ function render() {
     els.backDesc.textContent = '以后新增词卡或问答时，只需要更新这个 JSON 文件，再提交到 GitHub。';
     els.exampleLabel.textContent = '补充方式';
     els.example.textContent = '把 status 改成 ready，并往 cards / questions 数组里添加内容。';
+    requestAnimationFrame(fitFrontTerm);
     return;
   }
 
@@ -156,6 +186,8 @@ function render() {
     els.exampleLabel.textContent = '例子 / 公式';
     els.example.textContent = item.example || '—';
   }
+
+  requestAnimationFrame(fitFrontTerm);
 }
 
 function pickRandom(renderAfter = true) {
@@ -205,6 +237,7 @@ $('prevBtn').addEventListener('click', () => move(-1));
 $('nextBtn').addEventListener('click', () => move(1));
 $('flipBtn').addEventListener('click', () => els.card.classList.toggle('flipped'));
 $('randomBtn').addEventListener('click', () => pickRandom());
+window.addEventListener('resize', fitFrontTerm);
 
 bindTabs('[data-category]', 'category', loadPack);
 bindTabs('[data-level]', 'level', loadPack);
